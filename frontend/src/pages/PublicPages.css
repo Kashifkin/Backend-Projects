@@ -1,0 +1,1775 @@
+
+/* =====================================================
+   PEOPLEDESK PUBLIC PAGES
+   About Us and Contact
+===================================================== */
+
+.pd-public-page {
+  --pd-blue: #2563eb;
+  --pd-navy: #10233f;
+  --pd-text: #25334a;
+  --pd-muted: #68778d;
+  --pd-border: #e3eaf2;
+
+  min-height: 100vh;
+  background: #fff;
+  color: var(--pd-text);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+.pd-public-page *,
+.pd-public-page *::before,
+.pd-public-page *::after {
+  box-sizing: border-box;
+}
+
+.pd-public-page a {
+  text-decoration: none;
+}
+
+/* =====================================================
+   PUBLIC HEADER
+===================================================== */
+
+.pd-public-header {
+  position: relative;
+  min-height: 78px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+
+  border-bottom: 1px solid #eef1f5;
+}
+
+/* Brand */
+
+.pd-public-header > .pd-public-brand {
+  flex: 0 0 auto;
+}
+
+.pd-public-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  color: var(--pd-navy);
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  white-space: nowrap;
+}
+
+.pd-public-logo {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 12px;
+  background: var(--pd-blue);
+  color: #fff;
+
+  font-size: 21px;
+  font-weight: 800;
+}
+
+/* Navigation stays in the normal header layout */
+
+.pd-public-header > .pd-public-nav {
+  position: relative;
+  flex: 0 1 auto;
+  min-width: 0;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.pd-public-nav a {
+  flex: 0 0 auto;
+
+  color: #536176;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+
+  transition: color 0.2s ease;
+}
+
+.pd-public-nav a:hover,
+.pd-public-nav a.active {
+  color: var(--pd-blue);
+}
+
+/* =====================================================
+   ACCOUNT CONTROL — ABOUT AND CONTACT ONLY
+
+   The signed-in wrapper and signed-out Login link are
+   independently positioned at the top-right.
+
+   This selector requires .pd-public-page, so it does
+   not directly target Home or Careers page headers.
+===================================================== */
+
+/* Signed-in account wrapper */
+
+.pd-public-page > .pd-public-header > .pd-account-wrapper {
+  position: absolute;
+  top: 20px;
+  right: 28px;
+  left: auto;
+  bottom: auto;
+  z-index: 10000;
+
+  display: inline-flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: stretch;
+
+  width: max-content;
+  max-width: calc(100vw - 24px);
+  margin: 0;
+}
+
+/* Username button */
+
+.pd-public-page .pd-public-header .pd-account-trigger {
+  position: relative;
+  inset: auto;
+  transform: none;
+
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  width: auto;
+  min-width: 0;
+  min-height: 42px;
+  margin: 0;
+  padding: 10px 15px;
+
+  border: 1px solid #d7e2f0;
+  border-radius: 10px;
+
+  background: #fff;
+  color: var(--pd-navy);
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+
+  box-shadow: 0 3px 10px rgba(16, 35, 63, 0.08);
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.pd-public-page .pd-public-header .pd-account-trigger:hover {
+  background: #f8faff;
+  border-color: #b8ccef;
+}
+
+.pd-public-page .pd-public-header .pd-account-trigger:focus-visible {
+  outline: 2px solid rgba(37, 99, 235, 0.4);
+  outline-offset: 3px;
+}
+
+/* Signed-out Login link */
+
+.pd-public-page > .pd-public-header > a.pd-public-login {
+  position: absolute;
+  top: 20px;
+  right: 28px;
+  left: auto;
+  bottom: auto;
+  z-index: 10000;
+
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  width: auto;
+  min-height: 42px;
+  margin: 0;
+  padding: 10px 16px;
+
+  border: 1px solid #d7e2f0;
+  border-radius: 10px;
+
+  background: #fff;
+  color: var(--pd-navy);
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+
+  box-shadow: 0 3px 10px rgba(16, 35, 63, 0.08);
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.pd-public-page > .pd-public-header > a.pd-public-login:hover {
+  background: #f8faff;
+  border-color: #b8ccef;
+}
+
+/* =====================================================
+   LOGOUT DROPDOWN
+
+   Opens directly below the username.
+   Its right edge aligns with the username button.
+===================================================== */
+
+.pd-public-page .pd-public-header .pd-account-wrapper .pd-account-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  left: auto;
+  bottom: auto;
+  transform: none;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  width: max-content;
+  min-width: 100%;
+  max-width: calc(100vw - 24px);
+  margin: 0;
+  padding: 5px;
+
+  border: 1px solid #e3eaf2;
+  border-radius: 12px;
+
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(16, 35, 63, 0.14);
+
+  overflow: hidden;
+  z-index: 10001;
+}
+
+/* Logout menu item */
+
+.pd-public-page .pd-public-header .pd-account-menu button {
+  position: relative;
+  inset: auto;
+  transform: none;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+
+  width: 100%;
+  min-height: 40px;
+  margin: 0;
+  padding: 10px 12px;
+
+  border: 0;
+  border-radius: 7px;
+
+  background: transparent;
+  color: var(--pd-text);
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: left;
+  white-space: nowrap;
+
+  box-shadow: none;
+  cursor: pointer;
+
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.pd-public-page .pd-public-header .pd-account-menu button:hover {
+  background: #f2f6ff;
+  color: #1d4ed8;
+}
+
+.pd-public-page .pd-public-header .pd-account-menu button:focus-visible {
+  outline: 2px solid rgba(37, 99, 235, 0.35);
+  outline-offset: -2px;
+}
+
+/* =====================================================
+   SHARED PUBLIC TEXT
+===================================================== */
+
+.pd-public-eyebrow {
+  color: var(--pd-blue);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1.6;
+}
+
+/* =====================================================
+   ABOUT HERO
+===================================================== */
+
+.pd-about-hero {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 28px;
+
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 64px;
+}
+
+.pd-about-copy h1,
+.pd-contact-hero h1 {
+  margin: 16px 0 20px;
+
+  color: var(--pd-navy);
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+}
+
+.pd-about-copy h1 span,
+.pd-contact-hero h1 span {
+  color: var(--pd-blue);
+}
+
+.pd-about-copy > p:not(.pd-public-eyebrow),
+.pd-contact-hero > p:not(.pd-public-eyebrow) {
+  max-width: 590px;
+
+  color: var(--pd-muted);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =====================================================
+   PUBLIC BUTTONS
+===================================================== */
+
+.pd-public-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.pd-public-button,
+.pd-public-secondary {
+  min-height: 46px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 12px 20px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.pd-public-button {
+  background: var(--pd-blue);
+  color: #fff;
+}
+
+.pd-public-button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.pd-public-secondary {
+  border-color: #dce5ef;
+  background: #fff;
+  color: var(--pd-navy);
+}
+
+.pd-public-secondary:hover {
+  background: #f6f8fc;
+}
+
+/* =====================================================
+   ABOUT VISUAL
+===================================================== */
+
+.pd-about-visual {
+  position: relative;
+
+  min-height: 370px;
+
+  display: grid;
+  place-items: center;
+
+  overflow: hidden;
+  border-radius: 28px;
+
+  background: linear-gradient(
+    135deg,
+    #eaf2ff,
+    #f3f7ff 55%,
+    #e2edff
+  );
+}
+
+.pd-about-orb {
+  position: absolute;
+
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  border-radius: 50%;
+}
+
+.pd-about-orb-one {
+  width: 300px;
+  height: 300px;
+  top: -110px;
+  right: -60px;
+}
+
+.pd-about-orb-two {
+  width: 260px;
+  height: 260px;
+  bottom: -130px;
+  left: -60px;
+}
+
+.pd-about-visual-card {
+  position: relative;
+  z-index: 1;
+
+  width: min(78%, 350px);
+  padding: 32px;
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 22px 60px rgba(28, 63, 117, 0.1);
+}
+
+.pd-about-emoji {
+  font-size: 38px;
+}
+
+.pd-about-visual-card h2 {
+  margin: 18px 0 8px;
+
+  color: var(--pd-navy);
+  font-size: 27px;
+}
+
+.pd-about-visual-card p,
+.pd-about-value-card p {
+  color: var(--pd-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.pd-about-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 20px;
+}
+
+.pd-about-pills span {
+  padding: 7px 10px;
+  border-radius: 20px;
+
+  background: #edf4ff;
+  color: #2455a4;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* =====================================================
+   ABOUT MISSION AND FEATURES
+===================================================== */
+
+.pd-about-mission,
+.pd-about-features {
+  max-width: 1144px;
+  margin: 0 auto;
+  padding: 55px 28px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 65px;
+}
+
+.pd-about-mission {
+  border-top: 1px solid #edf1f6;
+}
+
+.pd-about-mission h2,
+.pd-about-features h2,
+.pd-public-section-heading h2,
+.pd-public-cta h2 {
+  margin: 10px 0;
+
+  color: var(--pd-navy);
+  font-size: clamp(27px, 3.5vw, 38px);
+  line-height: 1.25;
+  letter-spacing: -1px;
+}
+
+.pd-about-mission > p {
+  margin: 0;
+
+  color: var(--pd-muted);
+  font-size: 15px;
+  line-height: 1.95;
+}
+
+/* =====================================================
+   ABOUT VALUES
+===================================================== */
+
+.pd-about-values {
+  padding: 70px 28px;
+  background: #f7f9fd;
+}
+
+.pd-public-section-heading {
+  max-width: 700px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.pd-public-section-heading > p:last-child {
+  color: var(--pd-muted);
+  line-height: 1.8;
+}
+
+.pd-about-value-grid {
+  max-width: 1144px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.pd-about-value-card {
+  padding: 24px;
+  border: 1px solid #e6ebf3;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.pd-about-value-icon {
+  width: 48px;
+  height: 48px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 13px;
+  background: #edf4ff;
+
+  font-size: 24px;
+}
+
+.pd-about-value-card h3 {
+  margin: 20px 0 8px;
+
+  color: var(--pd-navy);
+  font-size: 17px;
+}
+
+.pd-about-value-card p {
+  margin-bottom: 0;
+}
+
+/* =====================================================
+   ABOUT FEATURE LIST
+===================================================== */
+
+.pd-about-feature-list {
+  display: grid;
+  gap: 12px;
+}
+
+.pd-about-feature-list > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+
+  padding: 12px 0;
+  border-bottom: 1px solid var(--pd-border);
+}
+
+.pd-about-feature-list > div > span {
+  color: var(--pd-blue);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.pd-about-feature-list p {
+  margin: 0;
+
+  color: var(--pd-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.pd-about-feature-list strong {
+  color: var(--pd-navy);
+}
+
+/* =====================================================
+   CALL TO ACTION AND FOOTER
+===================================================== */
+
+.pd-public-cta {
+  max-width: 1144px;
+  margin: 15px auto 60px;
+  padding: 50px 28px;
+
+  border-radius: 22px;
+  background: #f0f5ff;
+  text-align: center;
+}
+
+.pd-public-cta > p:not(.pd-public-eyebrow) {
+  color: var(--pd-muted);
+}
+
+.pd-public-cta .pd-public-actions {
+  justify-content: center;
+}
+
+.pd-public-footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 25px 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+
+  border-top: 1px solid #e9eef5;
+}
+
+.pd-public-footer > span,
+.pd-public-footer > a:last-child {
+  color: var(--pd-muted);
+  font-size: 12px;
+}
+
+/* =====================================================
+   CONTACT HERO
+===================================================== */
+
+.pd-contact-hero {
+  padding: 64px 24px 38px;
+  text-align: center;
+}
+
+.pd-contact-hero h1 {
+  margin-bottom: 14px;
+  font-size: clamp(36px, 5vw, 54px);
+}
+
+.pd-contact-hero > p:not(.pd-public-eyebrow) {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* =====================================================
+   CONTACT LAYOUT
+===================================================== */
+
+.pd-contact-layout {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 28px 75px;
+
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: start;
+  gap: 50px;
+}
+
+.pd-contact-info {
+  padding: 24px 0;
+}
+
+.pd-contact-info h2 {
+  margin: 12px 0;
+
+  color: var(--pd-navy);
+  font-size: 32px;
+  line-height: 1.25;
+  letter-spacing: -1px;
+}
+
+.pd-contact-info > p:not(.pd-public-eyebrow) {
+  color: var(--pd-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.pd-contact-info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.pd-contact-info-icon {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 12px;
+  background: #edf4ff;
+
+  font-size: 20px;
+}
+
+.pd-contact-info-item > div {
+  display: grid;
+  gap: 6px;
+}
+
+.pd-contact-info-item strong {
+  color: var(--pd-navy);
+  font-size: 14px;
+}
+
+.pd-contact-info-item span {
+  color: var(--pd-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.pd-contact-info-item a {
+  color: var(--pd-blue);
+  font-weight: 700;
+}
+
+/* =====================================================
+   CONTACT FORM
+===================================================== */
+
+.pd-contact-form {
+  padding: 30px;
+  border: 1px solid #e5eaf2;
+  border-radius: 20px;
+
+  background: #fff;
+  box-shadow: 0 15px 45px rgba(23, 48, 84, 0.06);
+}
+
+.pd-contact-form h2 {
+  margin: 0 0 8px;
+
+  color: var(--pd-navy);
+  font-size: 25px;
+}
+
+.pd-contact-form > p {
+  color: var(--pd-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.pd-form-field {
+  display: grid;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.pd-form-field label {
+  color: #34435a;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pd-form-field input,
+.pd-form-field textarea {
+  width: 100%;
+  padding: 13px 14px;
+
+  border: 1px solid #dce4ef;
+  border-radius: 10px;
+  outline: none;
+
+  background: #fff;
+  color: var(--pd-text);
+
+  font: inherit;
+  font-size: 14px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.pd-form-field input:focus,
+.pd-form-field textarea:focus {
+  border-color: var(--pd-blue);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.pd-form-field textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.pd-form-field input::placeholder,
+.pd-form-field textarea::placeholder {
+  color: #9aa6b7;
+}
+
+.pd-character-count {
+  color: var(--pd-muted);
+  font-size: 11px;
+  text-align: right;
+}
+
+.pd-contact-submit {
+  width: 100%;
+  margin-top: 22px;
+}
+
+.pd-contact-submit:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.pd-contact-privacy {
+  margin-bottom: 0;
+  font-size: 12px !important;
+}
+
+/* Form alerts */
+
+.pd-form-alert {
+  margin: 18px 0;
+  padding: 13px 15px;
+  border-radius: 10px;
+
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.pd-form-success {
+  border: 1px solid #a7e3c0;
+  background: #effcf4;
+  color: #17653a;
+}
+
+.pd-form-error {
+  border: 1px solid #fecaca;
+  background: #fff1f2;
+  color: #b42318;
+}
+
+/* =====================================================
+   TABLET RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 850px) {
+  .pd-public-header {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px 20px;
+  }
+
+  .pd-public-header > .pd-public-nav {
+    order: 3;
+    flex: 0 0 100%;
+    min-width: 0;
+    width: 100%;
+    margin: 0;
+
+    justify-content: flex-start;
+    gap: 22px;
+
+    overflow-x: auto;
+    padding: 6px 0;
+  }
+
+  .pd-about-hero {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding-top: 50px;
+  }
+
+  .pd-about-visual {
+    min-height: 320px;
+  }
+
+  .pd-about-value-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pd-contact-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .pd-contact-info {
+    padding-top: 0;
+  }
+}
+
+/* =====================================================
+   MOBILE RESPONSIVENESS
+===================================================== */
+
+@media (max-width: 560px) {
+  .pd-public-page > .pd-public-header > .pd-account-wrapper,
+  .pd-public-page > .pd-public-header > a.pd-public-login {
+    top: 12px;
+    right: 12px;
+  }
+
+  .pd-public-header {
+    padding: 15px 18px;
+    gap: 14px;
+  }
+
+  .pd-public-brand {
+    gap: 8px;
+    font-size: 18px;
+  }
+
+  .pd-public-logo {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+    border-radius: 10px;
+    font-size: 19px;
+  }
+
+  .pd-public-header > .pd-public-nav {
+    gap: 18px;
+  }
+
+  .pd-public-nav a {
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .pd-public-page .pd-public-header .pd-account-trigger {
+    min-height: 38px;
+    padding: 8px 11px;
+    font-size: 12px;
+  }
+
+  .pd-public-page > .pd-public-header > a.pd-public-login {
+    min-height: 38px;
+    padding: 9px 11px;
+    font-size: 12px;
+  }
+
+  .pd-public-page .pd-public-header .pd-account-wrapper .pd-account-menu {
+    max-width: calc(100vw - 24px);
+  }
+
+  .pd-about-hero,
+  .pd-about-mission,
+  .pd-about-features {
+    padding: 42px 20px;
+  }
+
+  .pd-about-copy h1,
+  .pd-contact-hero h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .pd-about-mission {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .pd-about-values {
+    padding: 48px 20px;
+  }
+
+  .pd-about-value-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pd-about-features {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .pd-public-cta {
+    margin: 10px 15px 35px;
+    padding: 35px 20px;
+  }
+
+  .pd-public-footer {
+    padding: 22px 20px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .pd-contact-hero {
+    padding: 45px 20px 25px;
+  }
+
+  .pd-contact-layout {
+    padding: 15px 18px 45px;
+  }
+
+  .pd-contact-form {
+    padding: 22px 18px;
+  }
+}
+
+
+/* =====================================================
+   SHARED PUBLIC HEADER — HOME, ABOUT, CONTACT
+   Careers can use these shared classes too.
+===================================================== */
+
+.pd-public-header,
+.pd-home .pd-shared-header {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  min-height: 78px;
+  margin: 0;
+  padding: 16px max(28px, calc((100vw - 1200px) / 2));
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+
+  background: #191a1b;
+  color: #f5f5f5;
+  border-bottom: 1px solid #343638;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Keep the brand at the left */
+
+.pd-public-header > .pd-public-brand,
+.pd-home .pd-shared-brand {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: 10px;
+
+  color: #f5f5f5;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.pd-public-logo,
+.pd-home .pd-shared-logo {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 13px;
+  background: #1747b8;
+  color: #fff;
+
+  font-size: 23px;
+  font-weight: 800;
+}
+
+/* One horizontal navigation row */
+
+.pd-public-header > .pd-public-nav,
+.pd-home .pd-shared-nav {
+  position: relative;
+  order: initial;
+  flex: 0 1 auto;
+  min-width: 0;
+  width: auto;
+  margin: 0 auto;
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+
+  overflow: visible;
+}
+
+.pd-public-nav a,
+.pd-home .pd-shared-nav a {
+  flex: 0 0 auto;
+  padding: 8px 0;
+
+  color: #b9b9b9;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+.pd-public-nav a:hover,
+.pd-home .pd-shared-nav a:hover,
+.pd-public-nav a.active,
+.pd-home .pd-shared-nav a.active {
+  color: #3478ff;
+}
+
+/* Account wrapper: top-right, separate from navigation */
+
+.pd-public-page > .pd-public-header > .pd-account-wrapper,
+.pd-home .pd-shared-header > .pd-account-wrapper {
+  position: absolute;
+  top: 16px;
+  right: max(28px, calc((100vw - 1200px) / 2));
+  left: auto;
+  bottom: auto;
+  z-index: 10000;
+
+  display: inline-flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: stretch;
+
+  width: max-content;
+  max-width: calc(100vw - 24px);
+  margin: 0;
+}
+
+/* Username trigger */
+
+.pd-public-page .pd-account-trigger,
+.pd-home .pd-shared-account.pd-account-trigger,
+.pd-home .pd-account-wrapper .pd-account-trigger {
+  position: relative;
+  inset: auto;
+  transform: none;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  width: auto;
+  min-width: 0;
+  min-height: 46px;
+  margin: 0;
+  padding: 10px 16px;
+
+  border: 1px solid #30363c;
+  border-radius: 11px;
+
+  background: #191a1b;
+  color: #dedede;
+
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.pd-public-page .pd-account-trigger:hover,
+.pd-home .pd-account-wrapper .pd-account-trigger:hover {
+  background: #242628;
+  border-color: #46515d;
+}
+
+/* Signed-out Login link */
+
+.pd-public-page > .pd-public-header > a.pd-public-login,
+.pd-home .pd-shared-header > a.pd-login {
+  position: absolute;
+  top: 66px;
+  right: max(28px, calc((100vw - 1200px) / 2));
+  left: auto;
+  bottom: auto;
+  z-index: 10000;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 46px;
+  margin: 0;
+  padding: 10px 16px;
+
+  border: 1px solid #30363c;
+  border-radius: 11px;
+
+  background: #191a1b;
+  color: #dedede;
+
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Logout dropdown: right edge aligned to username */
+
+.pd-public-page .pd-account-wrapper .pd-account-menu,
+.pd-home .pd-account-wrapper .pd-account-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  left: auto;
+  bottom: auto;
+  transform: none;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  width: max-content;
+  min-width: 100%;
+  max-width: calc(100vw - 24px);
+  margin: 0;
+  padding: 5px;
+
+  border: 1px solid #34383d;
+  border-radius: 11px;
+
+  background: #202224;
+  box-shadow: 0 12px 28px rgb(0 0 0 / 25%);
+
+  overflow: hidden;
+  z-index: 10001;
+}
+
+.pd-public-page .pd-account-menu button,
+.pd-home .pd-account-menu button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  width: 100%;
+  min-height: 40px;
+  margin: 0;
+  padding: 10px 12px;
+
+  border: 0;
+  border-radius: 7px;
+
+  background: transparent;
+  color: #ededed;
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.pd-public-page .pd-account-menu button:hover,
+.pd-home .pd-account-menu button:hover {
+  background: #30343a;
+  color: #6ea0ff;
+}
+
+.pd-public-page .pd-account-menu button:focus-visible,
+.pd-home .pd-account-menu button:focus-visible {
+  outline: 2px solid #3478ff;
+  outline-offset: -2px;
+}
+
+/* Mobile header */
+
+@media (max-width: 850px) {
+  .pd-public-header,
+  .pd-home .pd-shared-header {
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    padding: 14px 18px;
+  }
+
+  .pd-public-header > .pd-public-nav,
+  .pd-home .pd-shared-nav {
+    order: 3;
+    flex: 0 0 100%;
+    width: 100%;
+    margin: 0;
+    justify-content: flex-start;
+    gap: 22px;
+    overflow-x: auto;
+    padding: 5px 0;
+  }
+
+  .pd-public-page > .pd-public-header > .pd-account-wrapper,
+  .pd-home .pd-shared-header > .pd-account-wrapper {
+    top: 12px;
+    right: 12px;
+  }
+
+  .pd-public-page > .pd-public-header > a.pd-public-login,
+  .pd-home .pd-shared-header > a.pd-login {
+    top: 12px;
+    right: 12px;
+  }
+
+  .pd-public-header > .pd-public-brand,
+  .pd-home .pd-shared-brand {
+    font-size: 18px;
+  }
+
+  .pd-public-nav a,
+  .pd-home .pd-shared-nav a {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 420px) {
+  .pd-public-header > .pd-public-nav,
+  .pd-home .pd-shared-nav {
+    gap: 16px;
+  }
+
+  .pd-public-page .pd-account-trigger,
+  .pd-home .pd-account-wrapper .pd-account-trigger {
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+}
+
+/* =====================================================
+   FINAL FIX — ABOUT AND CONTACT ACCOUNT POSITION
+   Keep username at the top-right of the header.
+   Keep Logout directly underneath, right-aligned.
+   Does not affect Careers.
+===================================================== */
+
+.pd-public-page > .pd-public-header > .pd-account-wrapper {
+  position: absolute;
+  top: 16px;
+  right: max(28px, calc((100vw - 1200px) / 2));
+  left: auto;
+  bottom: auto;
+  z-index: 10000;
+}
+
+.pd-public-page > .pd-public-header > a.pd-public-login {
+  position: absolute;
+  top: 16px;
+  right: max(28px, calc((100vw - 1200px) / 2));
+  left: auto;
+  bottom: auto;
+  z-index: 10000;
+}
+
+.pd-public-page > .pd-public-header > .pd-account-wrapper
+  > .pd-account-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  left: auto;
+  bottom: auto;
+  transform: none;
+}
+
+@media (max-width: 560px) {
+  .pd-public-page > .pd-public-header > .pd-account-wrapper,
+  .pd-public-page > .pd-public-header > a.pd-public-login {
+    top: 12px;
+    right: 12px;
+  }
+}
+
+
+
+.pd-logout-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.58);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.pd-logout-modal {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  padding: 36px 30px 28px;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #111827;
+  text-align: center;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+  animation: pd-logout-appear 0.2s ease-out;
+}
+
+.pd-logout-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #f3f4f6;
+  color: #4b5563;
+  cursor: pointer;
+}
+
+.pd-logout-icon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.pd-logout-modal h2 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.pd-logout-modal p {
+  margin: 0 0 28px;
+  color: #6b7280;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.pd-logout-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.pd-logout-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.pd-logout-actions button:disabled,
+.pd-logout-close:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.pd-logout-cancel {
+  flex: 1;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #374151;
+}
+
+.pd-logout-cancel:hover {
+  background: #f3f4f6;
+}
+
+.pd-logout-confirm {
+  flex: 1;
+  border: 1px solid #dc2626;
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.pd-logout-confirm:hover {
+  background: #b91c1c;
+}
+
+@keyframes pd-logout-appear {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 420px) {
+  .pd-logout-modal {
+    padding: 32px 20px 22px;
+  }
+
+  .pd-logout-actions {
+    flex-direction: column-reverse;
+  }
+
+  .pd-logout-actions button {
+    width: 100%;
+    min-height: 46px;
+  }
+}
+
+/* =====================================================
+   FINAL SHARED PUBLIC HEADER + FOOTER
+   Overrides older duplicate header rules above.
+   ===================================================== */
+.pd-public-page { --pd-blue: #155eef; --pd-navy: #101d3d; --pd-text: #25334a; --pd-muted: #68778d; --pd-border: #e4eaf5; }
+.pd-public-header {
+  position: relative;
+  z-index: 100;
+  width: 100%;
+  max-width: none;
+  min-height: 82px;
+  margin: 0;
+  padding: 12px clamp(20px, 5.5vw, 96px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: #fff;
+  color: #101d3d;
+  border-bottom: 1px solid #e4eaf5;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  box-sizing: border-box;
+}
+.pd-public-header > .pd-public-brand {
+  position: static;
+  flex: 0 0 auto;
+  color: #101d3d;
+}
+.pd-public-brand { color: #101d3d; }
+.pd-public-logo { background: #155eef; color: #fff; }
+.pd-public-header > .pd-public-nav {
+  position: static;
+  order: initial;
+  flex: 0 1 auto;
+  width: auto;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(18px, 2.8vw, 42px);
+  overflow: visible;
+}
+.pd-public-nav a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 0;
+  color: #26334f;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.pd-public-nav a:hover,
+.pd-public-nav a.active { color: #155eef; }
+.pd-public-nav a.active::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: #155eef;
+  content: '';
+}
+/* Keep login/account in the header flow so it never overlaps the links. */
+
+/* LOGIN BUTTON — MATCH CAREERS NAVBAR */
+
+.pd-public-page .pd-public-header .pd-account-trigger,
+.pd-public-page > .pd-public-header > a.pd-public-login {
+  box-sizing: border-box !important;
+
+  position: relative !important;
+  inset: auto !important;
+  transform: none !important;
+
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  width: auto !important;
+  height: 46px !important;
+  min-height: 46px !important;
+  max-height: 46px !important;
+
+  margin: 0 !important;
+  padding: 0 20px !important;
+
+  background: transparent !important;
+  color: #1683ff !important;
+  border: 1px solid #24476f !important;
+  border-radius: 15px !important;
+  box-shadow: none !important;
+
+  font-family: inherit !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  white-space: nowrap !important;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.pd-public-page .pd-public-header .pd-account-trigger:hover,
+.pd-public-page > .pd-public-header > a.pd-public-login:hover {
+  background: #20252c !important;
+  border-color: #315b89 !important;
+  color: #60a5fa !important;
+}
+
+.pd-public-page .pd-public-header .pd-account-trigger:hover,
+.pd-public-page > .pd-public-header > a.pd-public-login:hover { background: #f2f6ff; }
+.pd-public-page .pd-public-header .pd-account-wrapper .pd-account-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  left: auto;
+  z-index: 10001;
+  border: 1px solid #e4eaf5;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(16,29,61,.14);
+}
+.pd-public-page .pd-public-header .pd-account-menu button { color: #25334a; }
+.pd-public-page .pd-public-header .pd-account-menu button:hover { background: #f2f6ff; color: #155eef; }
+.pd-public-footer {
+  max-width: none;
+  margin: 0;
+  padding: 28px clamp(20px, 5.5vw, 96px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  border-top: 0;
+  background: #101d3d;
+}
+.pd-public-footer .pd-public-brand { color: #fff; }
+.pd-public-footer .pd-public-logo { background: #155eef; }
+.pd-public-footer > span,
+.pd-public-footer > a:last-child { color: #c3cee4; font-size: 12px; }
+.pd-public-footer > a:last-child:hover { color: #fff; }
+@media (max-width: 850px) {
+  .pd-public-header { flex-wrap: wrap; gap: 12px 18px; padding: 14px 19px; }
+  .pd-public-header > .pd-public-nav {
+    order: 3;
+    flex: 0 0 100%;
+    width: 100%;
+    margin: 0;
+    justify-content: space-between;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 4px 0;
+  }
+  .pd-public-nav a { min-height: 40px; font-size: 13px; }
+  .pd-public-page > .pd-public-header > .pd-account-wrapper,
+  .pd-public-page > .pd-public-header > a.pd-public-login { margin-left: auto; }
+}
+@media (max-width: 560px) {
+  .pd-public-header { padding: 14px 16px; gap: 10px 12px; }
+  .pd-public-brand { gap: 8px; font-size: 18px; }
+  .pd-public-logo { width: 34px; height: 34px; flex-basis: 34px; font-size: 19px; }
+  .pd-public-header > .pd-public-nav { gap: 14px; justify-content: flex-start; }
+  .pd-public-page .pd-public-header .pd-account-trigger,
+  .pd-public-page > .pd-public-header > a.pd-public-login { min-height: 38px; padding: 8px 11px; font-size: 12px; }
+  .pd-public-footer { align-items: flex-start; flex-direction: column; padding: 22px 20px; }
+}
+
+
+/* Keep the navbar consistent across all public pages */
+.pd-public-header {
+  position: relative;
+  top: auto;
+  left: auto;
+  right: auto;
+  width: 100%;
+  min-height: 80px;
+  margin: 0;
+  box-sizing: border-box;
+  transform: none;
+}
+
+/* Keep navbar contents aligned consistently */
+.pd-public-header .pd-public-brand,
+.pd-public-header .pd-public-nav,
+.pd-public-header .pd-public-login {
+  box-sizing: border-box;
+}
+
+/* Prevent page content from shifting the navbar */
+.pd-public-header {
+  flex-shrink: 0;
+}

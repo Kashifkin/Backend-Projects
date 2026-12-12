@@ -1,0 +1,53 @@
+
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "app": {
+      "root": ".",
+      "framework": "django"
+    },
+    "frontend": {
+      "root": "frontend",
+      "framework": "vite"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api",
+      "destination": {
+        "service": "app"
+      }
+    },
+    {
+      "source": "/api/:path*",
+      "destination": {
+        "service": "app"
+      }
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": {
+        "service": "app"
+      }
+    },
+    {
+      "source": "/static/:path*",
+      "destination": {
+        "service": "app"
+      }
+    },
+    {
+      "source": "/media/:path*",
+      "destination": {
+        "service": "app"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "frontend",
+        "path": "index.html"
+      }
+    }
+  ]
+}

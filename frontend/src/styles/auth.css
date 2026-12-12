@@ -1,0 +1,733 @@
+/* ==========================================
+   PEOPLEDESK AUTHENTICATION PAGES
+   File: frontend/src/styles/auth.css
+========================================== */
+
+.auth-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(420px, 0.9fr);
+  min-height: 100vh;
+  width: 100%;
+  background: #17191b;
+  color: #f4f4f5;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+.auth-page *,
+.auth-page *::before,
+.auth-page *::after {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   BRANDING PANEL
+========================================== */
+
+.auth-page .auth-story {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+  padding: 48px clamp(32px, 6vw, 94px) 38px;
+  background: linear-gradient(
+    145deg,
+    #101a30 0%,
+    #19294a 55%,
+    #101a30 100%
+  );
+}
+
+.auth-page .brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.auth-page .brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #1739bd;
+  color: #fff;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.auth-page .brand strong {
+  display: block;
+  color: #f8fafc;
+  font-size: 22px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+}
+
+.auth-page .brand small {
+  display: block;
+  margin-top: 4px;
+  color: #aebbd0;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 2px;
+}
+
+.auth-page .story-content {
+  width: 100%;
+  max-width: 610px;
+  margin: 65px 0;
+}
+
+.auth-page .pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  padding: 10px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 30px;
+  color: #a9caff;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1px;
+}
+
+.auth-page .status-dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  border-radius: 50%;
+  background: #34d399;
+}
+
+.auth-page .story-content h1 {
+  margin: 0 0 24px;
+  color: #f4f4f5;
+  font-size: clamp(36px, 4.1vw, 64px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -2.4px;
+}
+
+.auth-page .story-content h1 em {
+  color: #82b6ff;
+  font-style: normal;
+}
+
+.auth-page .story-content > p {
+  max-width: 500px;
+  margin: 0;
+  color: #c0d2ed;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.auth-page .story-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 42px;
+}
+
+.auth-page .story-stats > div {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.auth-page .story-stats svg {
+  display: block;
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  color: #82b6ff;
+  stroke-width: 2;
+}
+
+.auth-page .story-stats strong {
+  display: block;
+  color: #f4f4f5;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.auth-page .story-stats small {
+  display: block;
+  margin-top: 5px;
+  color: #a9caff;
+  font-size: 12px;
+}
+
+.auth-page .story-footer {
+  color: #b4c2d7;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+/* ==========================================
+   FORM PANEL
+========================================== */
+
+.auth-page .auth-form-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 48px clamp(28px, 5vw, 76px) 30px;
+  background: #17191b;
+}
+
+.auth-page .auth-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 480px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #f4f4f5;
+}
+
+.auth-page .mobile-brand {
+  display: none;
+}
+
+.auth-page .auth-kicker {
+  margin-bottom: 14px;
+  color: #b6a58b;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 2px;
+}
+
+.auth-page .auth-card h2 {
+  margin: 0 0 10px;
+  color: #f4f4f5;
+  font-size: 38px;
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -1.2px;
+}
+
+.auth-page .auth-subtitle {
+  margin: 0 0 32px;
+  color: #b1b1b7;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.auth-page .auth-card label {
+  display: block;
+  margin: 0 0 9px;
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+/* ==========================================
+   INPUT FIELDS
+========================================== */
+
+.auth-page .auth-card > input,
+.auth-page .password-field input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 53px;
+  margin: 0;
+  padding: 0 16px;
+  border: 1px solid #35445c;
+  border-radius: 11px;
+  outline: none;
+  background: #191b1d;
+  color: #f4f4f5;
+  font-family: inherit;
+  font-size: 14px;
+  box-shadow: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.auth-page .auth-card > input {
+  margin-bottom: 21px;
+}
+
+.auth-page .auth-card > input::placeholder,
+.auth-page .password-field input::placeholder {
+  color: #747780;
+  opacity: 1;
+}
+
+.auth-page .auth-card > input:hover,
+.auth-page .password-field input:hover {
+  border-color: #53647f;
+}
+
+.auth-page .auth-card > input:focus,
+.auth-page .password-field input:focus {
+  border-color: #7895ff;
+  background: #1b1e22;
+  box-shadow: 0 0 0 3px rgba(96, 125, 255, 0.14);
+}
+
+/* ==========================================
+   PASSWORD FIELDS
+   Keep the eye icon inside the input without
+   overlapping the password text.
+========================================== */
+
+.auth-page .password-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  margin: 0 0 21px;
+}
+
+.auth-page .password-field input {
+  flex: 1 1 auto;
+  width: 100%;
+  min-width: 0;
+  padding: 0 52px 0 16px;
+}
+
+/* Eye / eye-off toggle */
+
+.auth-page .password-field .password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 36px;
+  width: 36px;
+  height: 36px;
+  margin: 0;
+  padding: 0;
+  transform: translateY(-50%);
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #cbd5e1;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.auth-page .password-field .password-toggle svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.auth-page .password-field .password-toggle:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.auth-page .password-field .password-toggle:focus-visible {
+  outline: 2px solid #82a5ff;
+  outline-offset: 1px;
+}
+
+/* ==========================================
+   FORGOT PASSWORD
+========================================== */
+
+.auth-page .auth-form-side .auth-card .login-forgot-row {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  align-self: stretch !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 20px;
+  margin: 10px 0 24px !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+  text-align: right !important;
+}
+
+.auth-page .auth-form-side .auth-card .login-forgot-row a {
+  display: inline-block !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #9bb5ff !important;
+  font-family: inherit;
+  font-size: 13px !important;
+  font-weight: 550 !important;
+  line-height: 20px !important;
+  text-align: right !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.auth-page .auth-form-side .auth-card .login-forgot-row a:hover {
+  color: #c5d3ff !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+
+.auth-page .auth-form-side .auth-card .login-forgot-row a:focus-visible {
+  outline: 2px solid #8ba9ff;
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   SUBMIT BUTTON
+   Separate button text and SVG icon.
+========================================== */
+
+.auth-page .auth-card .primary-button.auth-submit {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 54px;
+  margin: 0;
+  padding: 14px 20px;
+  border: 1px solid #203fbb;
+  border-radius: 11px;
+  background: #203fbb;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: none;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.auth-page .auth-card .primary-button.auth-submit svg {
+  display: block;
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.auth-page .auth-card .primary-button.auth-submit:hover:not(:disabled) {
+  border-color: #2c50d6;
+  background: #2c50d6;
+}
+
+.auth-page .auth-card .primary-button.auth-submit:focus-visible {
+  outline: 2px solid #91aaff;
+  outline-offset: 3px;
+}
+
+.auth-page .auth-card .primary-button.auth-submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+/* ==========================================
+   BOTTOM SIGN-IN / CREATE-ACCOUNT TEXT
+========================================== */
+
+.auth-page .auth-bottom {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  width: 100%;
+  margin-top: 28px;
+  color: #a1a1aa;
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.auth-page .auth-bottom a {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+  color: #aebeff;
+  font-size: inherit;
+  font-weight: 600;
+  line-height: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.auth-page .auth-bottom a:hover {
+  color: #d0daff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.auth-page .auth-bottom a:focus-visible {
+  outline: 2px solid #8ba9ff;
+  outline-offset: 3px;
+}
+
+/* ==========================================
+   ALERTS
+========================================== */
+
+.auth-page .auth-card .alert {
+  margin: 0 0 22px;
+  padding: 12px 14px;
+  border: 1px solid #35445c;
+  border-radius: 9px;
+  background: rgba(53, 68, 92, 0.2);
+  color: #dbeafe;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.auth-page .auth-card .alert.error {
+  border-color: #7f3038;
+  background: rgba(127, 48, 56, 0.16);
+  color: #ffb4bc;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.auth-page .auth-legal {
+  width: 100%;
+  max-width: 480px;
+  margin-top: auto;
+  padding-top: 45px;
+  color: #96969d;
+  font-size: 11px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+========================================== */
+
+@media (max-width: 1050px) {
+  .auth-page {
+    grid-template-columns: minmax(0, 1fr) minmax(390px, 0.9fr);
+  }
+
+  .auth-page .auth-story {
+    padding-right: 35px;
+    padding-left: 35px;
+  }
+
+  .auth-page .story-content h1 {
+    font-size: clamp(34px, 4.5vw, 48px);
+    letter-spacing: -1.5px;
+  }
+
+  .auth-page .story-stats {
+    gap: 20px;
+  }
+
+  .auth-page .auth-form-side {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 760px) {
+  .auth-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  .auth-page .auth-story {
+    display: block;
+    padding: 25px 24px 30px;
+  }
+
+  .auth-page .story-content {
+    margin: 35px 0 0;
+  }
+
+  .auth-page .pill {
+    margin-bottom: 18px;
+  }
+
+  .auth-page .story-content h1 {
+    max-width: 560px;
+    font-size: clamp(32px, 7vw, 46px);
+    letter-spacing: -1.2px;
+  }
+
+  .auth-page .story-content > p {
+    font-size: 14px;
+  }
+
+  .auth-page .story-stats {
+    margin-top: 25px;
+  }
+
+  .auth-page .story-footer {
+    margin-top: 35px;
+    font-size: 9px;
+  }
+
+  .auth-page .auth-form-side {
+    flex: 1;
+    justify-content: flex-start;
+    padding: 38px 24px 25px;
+  }
+
+  .auth-page .auth-card {
+    max-width: 480px;
+  }
+
+  .auth-page .mobile-brand {
+    display: flex;
+    margin-bottom: 32px;
+  }
+
+  .auth-page .auth-legal {
+    margin-top: 35px;
+    padding-top: 0;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE SCREENS
+========================================== */
+
+@media (max-width: 420px) {
+  .auth-page .auth-story {
+    padding: 22px 20px 25px;
+  }
+
+  .auth-page .auth-form-side {
+    padding: 32px 20px 24px;
+  }
+
+  .auth-page .story-content h1 {
+    font-size: 32px;
+  }
+
+  .auth-page .story-stats {
+    flex-direction: column;
+    gap: 17px;
+  }
+
+  .auth-page .auth-card h2 {
+    font-size: 33px;
+  }
+
+  .auth-page .auth-subtitle {
+    margin-bottom: 26px;
+  }
+
+  .auth-page .auth-bottom {
+    column-gap: 6px;
+    row-gap: 4px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-page *,
+  .auth-page *::before,
+  .auth-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* ==========================================
+   MICROSOFT EDGE PASSWORD ICON FIX
+   Keep the custom React eye toggle only.
+========================================== */
+
+.auth-page input::-ms-reveal,
+.auth-page input::-ms-clear {
+  display: none;
+}
+
+.auth-page input[type="password"]::-ms-reveal,
+.auth-page input[type="password"]::-ms-clear {
+  display: none;
+}
+
+
+/* ==========================================
+   PHONES AND SMALL TABLETS
+   Hide the branding panel so only the form
+   shows. Desktop layout is unchanged.
+   Keep this block at the very bottom.
+========================================== */
+
+@media (max-width: 900px) {
+  .auth-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+
+  .auth-page .auth-story {
+    display: none;
+  }
+
+  .auth-page .auth-form-side {
+    flex: 1;
+    justify-content: flex-start;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 32px 22px 24px;
+  }
+
+  .auth-page .mobile-brand {
+    display: flex;
+    margin-bottom: 28px;
+  }
+
+  .auth-page .auth-legal {
+    margin-top: 30px;
+    padding-top: 0;
+  }
+}

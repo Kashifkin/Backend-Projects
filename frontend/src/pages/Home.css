@@ -1,0 +1,2164 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* ========================================
+   PEOPLEDESK HOME - BASE
+======================================== */
+
+.pd-home {
+  --pd-blue: #155eef;
+  --pd-blue-dark: #1048c7;
+  --pd-navy: #101d3d;
+  --pd-muted: #55627a;
+  --pd-line: #e4eaf5;
+  --pd-gutter: clamp(20px, 5.5vw, 96px);
+
+  width: 100%;
+  min-width: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  color: var(--pd-navy);
+  background: #fff;
+  font-family: 'DM Sans', sans-serif;
+  overflow: clip;
+  isolation: isolate;
+}
+
+.pd-home,
+.pd-home *,
+.pd-home *::before,
+.pd-home *::after {
+  box-sizing: border-box;
+}
+
+.pd-home a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.pd-home .pd-icon {
+  display: block;
+  width: 23px;
+  height: 23px;
+  flex: 0 0 auto;
+}
+
+/* ========================================
+   HEADER AND NAVIGATION
+   Stable layout across page navigation
+======================================== */
+
+.pd-home .pd-header {
+  position: relative;
+  inset: auto;
+  z-index: 100;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  min-height: 82px;
+  margin: 0;
+  padding: 12px var(--pd-gutter);
+  background: #fff;
+  color: var(--pd-navy);
+  border: 0;
+  border-bottom: 1px solid var(--pd-line);
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+  flex-shrink: 0;
+}
+
+.pd-home .pd-brand {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 11px;
+  margin: 0;
+  padding: 0;
+  color: var(--pd-navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.9px;
+  white-space: nowrap;
+  transform: none;
+}
+
+.pd-home .pd-brand-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  margin: 0;
+  padding: 0;
+  border-radius: 11px;
+  color: #fff;
+  background: var(--pd-blue);
+  font-size: 22px;
+  letter-spacing: 0;
+}
+
+.pd-home .pd-nav {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+  height: 56px;
+  margin: 0;
+  padding: 0;
+  gap: clamp(18px, 2.8vw, 42px);
+  transform: none;
+}
+
+.pd-home .pd-nav a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  color: #26334f;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.pd-home .pd-nav a:hover,
+.pd-home .pd-nav a.active {
+  color: var(--pd-blue);
+}
+
+.pd-home .pd-nav a.active::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background: var(--pd-blue);
+  border-radius: 3px 3px 0 0;
+}
+
+.pd-home .pd-account {
+  position: relative;
+  inset: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  justify-self: end;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  transform: none;
+}
+
+.pd-home .pd-account .pd-login {
+  position: static !important;
+  inset: auto !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  margin: 0 !important;
+  padding: 10px 18px;
+  color: var(--pd-blue) !important;
+  background: #fff !important;
+  border: 1px solid #c9d8f5 !important;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(16, 29, 61, 0.05);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transform: none !important;
+  transition: background 0.2s ease;
+}
+
+.pd-home .pd-login .pd-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.pd-home .pd-account .pd-login:hover {
+  background: #f2f6ff !important;
+}
+
+/* Keep account menus positioned relative to their own trigger. */
+.pd-home .pd-account > * {
+  max-width: 100%;
+}
+
+.pd-home .pd-account button:focus-visible,
+.pd-home .pd-nav a:focus-visible,
+.pd-home .pd-brand:focus-visible {
+  outline: 3px solid #8bb2ff;
+  outline-offset: 4px;
+}
+
+/* ========================================
+   HERO
+======================================== */
+
+.pd-home .pd-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  min-height: 470px;
+  background-color: #f8fbff;
+  background-image: linear-gradient(110deg, #f8fbff 0%, #fff 50%, #edf4ff 100%);
+}
+
+.pd-home .pd-hero-copy {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  min-width: 0;
+  padding: clamp(44px, 6vw, 88px) 30px clamp(42px, 5vw, 70px) var(--pd-gutter);
+}
+
+.pd-home .pd-eyebrow {
+  margin: 0 0 12px;
+  color: var(--pd-blue);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.pd-home .pd-hero h1 {
+  max-width: 570px;
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(42px, 4.5vw, 66px);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -2.7px;
+}
+
+.pd-home .pd-hero h1 span,
+.pd-home .pd-section-copy h2 span,
+.pd-home .pd-careers-content h2 span {
+  color: var(--pd-blue);
+}
+
+.pd-home .pd-hero-description {
+  max-width: 500px;
+  margin: 22px 0 30px;
+  color: #475670;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.pd-home .pd-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.pd-home .pd-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.pd-home .pd-button:hover {
+  transform: translateY(-2px);
+}
+
+.pd-home .pd-button .pd-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.pd-home .pd-button-primary {
+  color: #fff !important;
+  background: var(--pd-blue);
+  box-shadow: 0 8px 18px rgba(21, 94, 239, 0.18);
+}
+
+.pd-home .pd-button-primary:hover {
+  background: var(--pd-blue-dark);
+  box-shadow: 0 10px 24px rgba(21, 94, 239, 0.25);
+}
+
+.pd-home .pd-button-outline {
+  color: var(--pd-blue) !important;
+  background: #eef3ff;
+  border-color: #7d9ff0;
+}
+
+.pd-home .pd-button-outline:hover {
+  background: #e1eaff;
+}
+
+.pd-home .pd-hero-image {
+  position: relative;
+  min-width: 0;
+  min-height: 470px;
+  overflow: hidden;
+  background-image: url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1500&q=85');
+  background-size: cover;
+  background-position: 60% 35%;
+}
+
+.pd-home .pd-hero-image::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #f8fbff 0%, rgba(248, 251, 255, 0.58) 8%, rgba(248, 251, 255, 0) 34%),
+    linear-gradient(0deg, rgba(13, 31, 67, 0.45), transparent 50%),
+    linear-gradient(0deg, rgba(21, 94, 239, 0.14), rgba(21, 94, 239, 0.14));
+}
+
+.pd-home .pd-image-note {
+  position: absolute;
+  right: 28px;
+  bottom: 25px;
+  left: 28px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 370px;
+  padding: 15px 18px;
+  color: #fff;
+  background: rgba(13, 31, 67, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 16px;
+  backdrop-filter: blur(14px);
+}
+
+.pd-home .pd-note-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 12px;
+}
+
+.pd-home .pd-image-note strong,
+.pd-home .pd-image-note small {
+  display: block;
+}
+
+.pd-home .pd-image-note strong {
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.pd-home .pd-image-note small {
+  color: #fff;
+  opacity: 0.92;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ========================================
+   STATS
+======================================== */
+
+.pd-home .pd-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 26px var(--pd-gutter);
+  background: #f7f9ff;
+  border-top: 1px solid #e9effb;
+  border-bottom: 1px solid #e9effb;
+}
+
+.pd-home .pd-stat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 6px 20px;
+  border-right: 1px solid #dce5f7;
+}
+
+.pd-home .pd-stat:last-child {
+  border-right: 0;
+}
+
+.pd-home .pd-stat > .pd-icon {
+  width: 31px;
+  height: 31px;
+  color: var(--pd-blue);
+}
+
+.pd-home .pd-stat strong,
+.pd-home .pd-stat span {
+  display: block;
+}
+
+.pd-home .pd-stat strong {
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.pd-home .pd-stat span {
+  margin-top: 3px;
+  color: var(--pd-muted);
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+/* ========================================
+   SERVICES
+======================================== */
+
+.pd-home .pd-services-section {
+  padding: 69px var(--pd-gutter) 76px;
+}
+
+.pd-home .pd-services-intro {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.pd-home .pd-section-copy {
+  min-width: 0;
+}
+
+.pd-home .pd-section-copy h2 {
+  margin: 0 0 12px;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(25px, 3vw, 36px);
+  line-height: 1.2;
+  letter-spacing: -1.3px;
+}
+
+.pd-home .pd-section-copy > p:last-child {
+  max-width: 620px;
+  margin: 0;
+  color: var(--pd-muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.pd-home .pd-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  padding-bottom: 4px;
+  color: var(--pd-blue) !important;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.pd-home .pd-text-link .pd-icon {
+  width: 17px;
+  height: 17px;
+}
+
+.pd-home .pd-services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.pd-home .pd-service-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  min-height: 124px;
+  padding: 20px 18px;
+  background: linear-gradient(140deg, #fff, #f8faff);
+  border: 1px solid #e2eaf9;
+  border-radius: 16px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.pd-home .pd-service-card:hover {
+  transform: translateY(-4px);
+  border-color: #bfd1fc;
+  box-shadow: 0 14px 30px rgba(22, 62, 133, 0.08);
+}
+
+.pd-home .pd-service-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 46px;
+  height: 46px;
+  color: var(--pd-blue);
+  background: #eaf1ff;
+  border-radius: 13px;
+}
+
+.pd-home .pd-service-card h3 {
+  margin: 0 0 5px;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.pd-home .pd-service-card p {
+  margin: 0;
+  color: var(--pd-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.pd-home .pd-card-arrow {
+  display: none;
+  margin-left: auto;
+  color: var(--pd-blue);
+}
+
+/* ========================================
+   CAREERS BANNER
+======================================== */
+
+.pd-home .pd-careers-banner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  min-height: 290px;
+  margin: 0 var(--pd-gutter) 75px;
+  overflow: hidden;
+  background: #edf3ff;
+  border-radius: 24px;
+}
+
+.pd-home .pd-careers-content {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  padding: 43px 48px;
+}
+
+.pd-home .pd-careers-content h2 {
+  margin: 0 0 13px;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(29px, 3.4vw, 42px);
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+}
+
+.pd-home .pd-careers-content > p:not(.pd-eyebrow) {
+  max-width: 440px;
+  margin: 0 0 24px;
+  color: #4a587a;
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+
+.pd-home .pd-button-light {
+  color: #fff !important;
+  background: var(--pd-blue);
+}
+
+.pd-home .pd-button-light:hover {
+  background: var(--pd-blue-dark);
+}
+
+.pd-home .pd-careers-art {
+  position: relative;
+  min-width: 0;
+  min-height: 290px;
+  overflow: hidden;
+  background: radial-gradient(circle at 58% 48%, #d5e3ff 0, #e5edff 30%, rgba(237, 243, 255, 0) 67%);
+}
+
+.pd-home .pd-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 260px;
+  height: 260px;
+  border: 1px solid #c5d7ff;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.pd-home .pd-orbit-two {
+  width: 340px;
+  height: 340px;
+  border-color: #d4e0fb;
+}
+
+.pd-home .pd-art-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  width: 235px;
+  min-height: 145px;
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 22px 55px rgba(36, 78, 151, 0.14);
+  backdrop-filter: blur(10px);
+  transform: translate(-50%, -50%) rotate(-4deg);
+}
+
+.pd-home .pd-art-card .pd-icon {
+  width: 31px;
+  height: 31px;
+  margin-bottom: 5px;
+  color: var(--pd-blue);
+}
+
+.pd-home .pd-art-card span {
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.pd-home .pd-art-card small {
+  color: #5f6c85;
+  font-size: 12.5px;
+}
+
+.pd-home .pd-spark {
+  position: absolute;
+  color: var(--pd-blue);
+}
+
+.pd-home .pd-spark-one {
+  top: 35px;
+  right: 20%;
+  font-size: 28px;
+}
+
+.pd-home .pd-spark-two {
+  bottom: 37px;
+  left: 18%;
+  color: #8aaeff;
+  font-size: 34px;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.pd-home .pd-footer {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 30px;
+  padding: 37px var(--pd-gutter) 20px;
+  color: #fff;
+  background: #101d3d;
+}
+
+.pd-home .pd-footer::before {
+  content: '';
+  position: absolute;
+  top: -55px;
+  right: -25px;
+  width: 150px;
+  height: 150px;
+  border: 1px solid rgba(96, 145, 255, 0.22);
+  border-radius: 50%;
+  box-shadow: 0 0 0 25px rgba(96, 145, 255, 0.06), 0 0 0 50px rgba(96, 145, 255, 0.04);
+  pointer-events: none;
+}
+
+.pd-home .pd-brand-footer {
+  color: #fff !important;
+  font-size: 21px;
+}
+
+.pd-home .pd-brand-footer .pd-brand-mark {
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+}
+
+.pd-home .pd-footer-contact {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.pd-home .pd-footer-mail {
+  flex: 0 0 auto;
+  color: #85aaff;
+}
+
+.pd-home .pd-footer-mail .pd-icon {
+  width: 29px;
+  height: 29px;
+}
+
+.pd-home .pd-footer-contact strong,
+.pd-home .pd-footer-contact span {
+  display: block;
+}
+
+.pd-home .pd-footer-contact strong {
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.pd-home .pd-footer-contact span {
+  color: #c3cee4;
+  font-size: 13.5px;
+}
+
+.pd-home .pd-button-footer {
+  position: relative;
+  z-index: 1;
+  color: var(--pd-navy) !important;
+  background: #fff;
+}
+
+.pd-home .pd-footer-bottom {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 18px;
+  color: #b4c0da;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 13px;
+}
+
+.pd-home .pd-footer-bottom div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.pd-home .pd-footer-bottom a:hover {
+  color: #fff;
+}
+
+/* ========================================
+   MEDIUM DESKTOP / TABLET
+======================================== */
+
+@media (max-width: 1100px) {
+  .pd-home .pd-header {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 18px;
+  }
+
+  .pd-home .pd-brand {
+    font-size: 21px;
+  }
+
+  .pd-home .pd-nav {
+    gap: clamp(12px, 2vw, 22px);
+  }
+
+  .pd-home .pd-nav a {
+    font-size: 14px;
+  }
+
+  .pd-home .pd-account .pd-login {
+    padding-inline: 14px;
+  }
+
+  .pd-home .pd-hero {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .pd-home .pd-hero h1 {
+    font-size: clamp(40px, 5.3vw, 55px);
+  }
+
+  .pd-home .pd-stats {
+    padding-inline: 18px;
+  }
+
+  .pd-home .pd-stat {
+    gap: 10px;
+    padding-inline: 12px;
+  }
+
+  .pd-home .pd-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pd-home .pd-careers-banner {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  }
+
+  .pd-home .pd-careers-content {
+    padding: 38px 32px;
+  }
+}
+
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 700px) {
+  .pd-home .pd-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 0;
+    gap: 12px 16px;
+    padding: 14px 19px;
+  }
+
+  .pd-home .pd-brand {
+    gap: 8px;
+    font-size: 20px;
+  }
+
+  .pd-home .pd-brand-mark {
+    flex-basis: 34px;
+    width: 34px;
+    height: 34px;
+    font-size: 19px;
+  }
+
+  .pd-home .pd-account {
+    order: 1;
+    margin-left: auto;
+  }
+
+  .pd-home .pd-account .pd-login {
+    min-height: 40px;
+    padding: 8px 13px;
+    font-size: 14px;
+  }
+
+  .pd-home .pd-nav {
+    order: 2;
+    display: flex;
+    flex: 0 0 100%;
+    justify-content: space-between;
+    width: 100%;
+    height: 42px;
+    gap: 8px;
+  }
+
+  .pd-home .pd-nav a {
+    font-size: 14px;
+  }
+
+  .pd-home .pd-hero {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pd-home .pd-hero-copy {
+    padding: 43px 23px 34px;
+  }
+
+  .pd-home .pd-hero h1 {
+    max-width: 500px;
+    font-size: clamp(42px, 11vw, 58px);
+    letter-spacing: -2px;
+  }
+
+  .pd-home .pd-hero-description {
+    margin-top: 17px;
+    font-size: 16px;
+  }
+
+  .pd-home .pd-hero-image {
+    min-height: 300px;
+    background-position: 60% 35%;
+  }
+
+  .pd-home .pd-hero-image::before {
+    background:
+      linear-gradient(0deg, rgba(13, 31, 67, 0.45), transparent 60%),
+      linear-gradient(0deg, rgba(21, 94, 239, 0.14), rgba(21, 94, 239, 0.14));
+  }
+
+  .pd-home .pd-image-note {
+    right: 17px;
+    bottom: 17px;
+    left: 17px;
+  }
+
+  .pd-home .pd-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 14px 12px;
+  }
+
+  .pd-home .pd-stat {
+    justify-content: flex-start;
+    min-height: 84px;
+    padding: 12px;
+    border-right: 0;
+  }
+
+  .pd-home .pd-stat:nth-child(odd) {
+    border-right: 1px solid #dce5f7;
+  }
+
+  .pd-home .pd-stat:nth-child(-n + 2) {
+    border-bottom: 1px solid #dce5f7;
+  }
+
+  .pd-home .pd-stat > .pd-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .pd-home .pd-stat strong {
+    font-size: 14px;
+  }
+
+  .pd-home .pd-stat span {
+    font-size: 12.5px;
+    line-height: 1.4;
+  }
+
+  .pd-home .pd-services-section {
+    padding: 48px 21px 50px;
+  }
+
+  .pd-home .pd-services-intro {
+    display: block;
+  }
+
+  .pd-home .pd-section-copy h2 {
+    font-size: 28px;
+  }
+
+  .pd-home .pd-text-link {
+    margin-top: 16px;
+  }
+
+  .pd-home .pd-services-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .pd-home .pd-service-card {
+    min-height: 91px;
+    padding: 15px;
+  }
+
+  .pd-home .pd-card-arrow {
+    display: block;
+  }
+
+  .pd-home .pd-careers-banner {
+    display: block;
+    margin: 0 18px 50px;
+  }
+
+  .pd-home .pd-careers-content {
+    padding: 33px 24px 28px;
+  }
+
+  .pd-home .pd-careers-content h2 {
+    font-size: 34px;
+  }
+
+  .pd-home .pd-careers-art {
+    min-height: 210px;
+  }
+
+  .pd-home .pd-orbit {
+    width: 205px;
+    height: 205px;
+  }
+
+  .pd-home .pd-orbit-two {
+    width: 280px;
+    height: 280px;
+  }
+
+  .pd-home .pd-footer {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 23px 14px;
+    padding: 31px 22px 18px;
+  }
+
+  .pd-home .pd-footer-contact {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .pd-home .pd-brand-footer {
+    font-size: 19px;
+  }
+
+  .pd-home .pd-button-footer {
+    grid-column: 2;
+    grid-row: 1;
+    min-height: 42px;
+    padding-inline: 14px;
+    font-size: 14px;
+  }
+
+  .pd-home .pd-footer-bottom {
+    flex-wrap: wrap;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 380px) {
+  .pd-home .pd-header {
+    padding-inline: 13px;
+    gap: 10px;
+  }
+
+  .pd-home .pd-brand {
+    font-size: 18px;
+  }
+
+  .pd-home .pd-account .pd-login {
+    gap: 5px;
+    padding-inline: 10px;
+  }
+
+  .pd-home .pd-nav {
+    gap: 5px;
+  }
+
+  .pd-home .pd-nav a {
+    font-size: 13px;
+  }
+
+  .pd-home .pd-hero-copy {
+    padding-inline: 18px;
+  }
+
+  .pd-home .pd-hero h1 {
+    font-size: 40px;
+  }
+
+  .pd-home .pd-stats {
+    padding-inline: 8px;
+  }
+
+  .pd-home .pd-stat {
+    gap: 8px;
+    padding-inline: 8px;
+  }
+
+  .pd-home .pd-footer {
+    padding-inline: 16px;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY AND PAGE BACKGROUND
+======================================== */
+
+.pd-home a:focus-visible,
+.pd-home button:focus-visible {
+  outline: 3px solid #8bb2ff;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pd-home *,
+  .pd-home *::before,
+  .pd-home *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ========================================
+   GLOBAL RESET
+======================================== */
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  background-color: #fff;
+}
+
+@supports not (overflow: clip) {
+  .pd-home {
+    overflow-x: hidden;
+  }
+}
+
+
+
+/* Use the same font and sizes as the About / Contact header */
+.pd-home .pd-header,
+.pd-home .pd-header .pd-brand,
+.pd-home .pd-nav a,
+.pd-home .pd-header .pd-account .pd-login {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+.pd-home .pd-brand {
+  gap: 10px;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.pd-home .pd-nav a {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pd-home .pd-header .pd-account .pd-login {
+  min-height: 46px;
+  padding: 10px 16px;
+  border-radius: 11px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 560px) {
+  .pd-home .pd-brand { gap: 8px; font-size: 18px; }
+
+  .pd-home .pd-brand-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    font-size: 19px;
+  }
+
+  .pd-home .pd-header .pd-account .pd-login {
+    min-height: 38px;
+    padding: 9px 11px;
+    font-size: 12px;
+  }
+}
+
+
+/* =====================================================
+   GLOBAL NAVBAR ALIGNMENT FIX
+   HOME + ABOUT + CAREERS + CONTACT
+===================================================== */
+
+/* Apply the same header layout to every public page */
+
+/* =====================================================
+   GLOBAL NAVBAR ALIGNMENT
+   HOME + ABOUT + CAREERS + CONTACT
+   Consistent desktop and mobile header layout
+===================================================== */
+
+/* Shared header layout across all public pages */
+.pd-home .pd-header,
+.pd-home .pd-shared-header,
+.pd-public-header,
+.careers-header {
+  position: relative;
+  inset: auto;
+  z-index: 100;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: 24px;
+
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  min-height: 82px;
+  margin: 0;
+  padding: 12px clamp(20px, 5.5vw, 96px);
+
+  box-sizing: border-box;
+  background: #fff;
+  border: 0;
+  border-bottom: 1px solid #e4eaf5;
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+}
+
+/* Logo: always anchored to the left column */
+.pd-home .pd-header > .pd-brand,
+.pd-home .pd-shared-header > .pd-shared-brand,
+.pd-public-header > .pd-public-brand,
+.careers-header > .careers-brand {
+  position: static;
+  inset: auto;
+
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+
+  grid-column: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+
+  white-space: nowrap;
+  transform: none;
+}
+
+/* Navigation: always centered in the middle column */
+.pd-home .pd-header > .pd-nav,
+.pd-home .pd-shared-header > .pd-shared-nav,
+.pd-public-header > .pd-public-nav,
+.careers-header > .careers-header-nav {
+  position: static;
+  inset: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+
+  grid-column: 2;
+  min-width: 0;
+  width: max-content;
+  max-width: 100%;
+  height: 56px;
+  margin: 0;
+  padding: 0;
+
+  gap: clamp(18px, 2.8vw, 42px);
+  white-space: nowrap;
+  overflow: visible;
+  transform: none;
+}
+
+/* Keep every navigation link on one line */
+.pd-home .pd-nav a,
+.pd-home .pd-shared-nav a,
+.pd-public-nav a,
+.careers-header-nav .careers-header-link {
+  position: relative;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+/* Account controls: always anchored to the right column */
+.pd-home .pd-header > .pd-account,
+.pd-home .pd-shared-header > .pd-account-wrapper,
+.pd-home .pd-shared-header > a.pd-login,
+.pd-public-header > .pd-account-wrapper,
+.pd-public-header > a.pd-public-login,
+.careers-header > .pd-account-wrapper,
+.careers-header > .pd-public-login,
+.careers-header > .careers-header-account {
+  position: relative;
+  inset: auto;
+
+  display: flex;
+  align-items: center;
+  justify-self: end;
+
+  grid-column: 3;
+  min-width: 0;
+  width: max-content;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+
+  transform: none;
+}
+
+/* Ensure the Home page login button does not use absolute positioning */
+.pd-home .pd-header > .pd-account .pd-login,
+.pd-home .pd-shared-header > .pd-account-wrapper .pd-login,
+.pd-public-header > .pd-account-wrapper .pd-login {
+  position: static !important;
+  inset: auto !important;
+  margin: 0 !important;
+  transform: none !important;
+}
+
+/* Dropdowns stay attached to their account controls */
+.pd-home .pd-account,
+.pd-home .pd-account-wrapper,
+.pd-public-header .pd-account-wrapper,
+.pd-public-page .pd-account-wrapper,
+.careers-header .pd-account-wrapper {
+  position: relative;
+}
+
+.pd-home .pd-account-menu,
+.pd-public-page .pd-account-menu,
+.careers-header .pd-account-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  left: auto;
+  z-index: 10001;
+}
+
+/* Prevent header children from changing the overall layout */
+.pd-home .pd-header > *,
+.pd-home .pd-shared-header > *,
+.pd-public-header > *,
+.careers-header > * {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+/* =====================================================
+   TABLET AND MOBILE NAVIGATION
+===================================================== */
+
+@media (max-width: 850px) {
+  .pd-home .pd-header,
+  .pd-home .pd-shared-header,
+  .pd-public-header,
+  .careers-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 0;
+    gap: 12px 18px;
+    padding: 14px 19px;
+  }
+
+  /* Logo remains at the top left */
+  .pd-home .pd-header > .pd-brand,
+  .pd-home .pd-shared-header > .pd-shared-brand,
+  .pd-public-header > .pd-public-brand,
+  .careers-header > .careers-brand {
+    order: 1;
+    flex: 0 1 auto;
+    margin: 0;
+  }
+
+  /* Account remains at the top right */
+  .pd-home .pd-header > .pd-account,
+  .pd-home .pd-shared-header > .pd-account-wrapper,
+  .pd-home .pd-shared-header > a.pd-login,
+  .pd-public-header > .pd-account-wrapper,
+  .pd-public-header > a.pd-public-login,
+  .careers-header > .pd-account-wrapper,
+  .careers-header > .pd-public-login,
+  .careers-header > .careers-header-account {
+    order: 2;
+    flex: 0 0 auto;
+    width: max-content;
+    max-width: 100%;
+    margin: 0 0 0 auto;
+  }
+
+  /* Navigation occupies a consistent full-width second row */
+  .pd-home .pd-header > .pd-nav,
+  .pd-home .pd-shared-header > .pd-shared-nav,
+  .pd-public-header > .pd-public-nav,
+  .careers-header > .careers-header-nav {
+    order: 3;
+
+    display: flex;
+    flex: 0 0 100%;
+    align-self: stretch;
+    justify-content: flex-start;
+
+    width: 100%;
+    max-width: 100%;
+    height: 42px;
+    margin: 0;
+    padding: 5px 0;
+
+    gap: 22px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .pd-home .pd-nav a,
+  .pd-home .pd-shared-nav a,
+  .pd-public-nav a,
+  .careers-header-nav .careers-header-link {
+    flex: 0 0 auto;
+  }
+}
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 560px) {
+  .pd-home .pd-header,
+  .pd-home .pd-shared-header,
+  .pd-public-header,
+  .careers-header {
+    gap: 10px 12px;
+    padding: 14px 16px;
+  }
+
+  .pd-home .pd-brand {
+    gap: 8px;
+    font-size: 20px;
+  }
+
+  .pd-home .pd-brand-mark {
+    flex-basis: 34px;
+    width: 34px;
+    height: 34px;
+    font-size: 19px;
+  }
+
+  .pd-home .pd-nav,
+  .pd-home .pd-shared-nav,
+  .pd-public-nav,
+  .careers-header-nav {
+    gap: 14px;
+  }
+
+  .pd-home .pd-nav a,
+  .pd-home .pd-shared-nav a,
+  .pd-public-nav a,
+  .careers-header-nav .careers-header-link {
+    font-size: 13px;
+  }
+
+  .pd-home .pd-account .pd-login {
+    min-height: 40px;
+    padding: 8px 13px;
+    font-size: 14px;
+  }
+}
+
+/* =====================================================
+   ACCESSIBILITY
+===================================================== */
+
+.pd-home .pd-header a:focus-visible,
+.pd-home .pd-header button:focus-visible,
+.pd-home .pd-shared-header a:focus-visible,
+.pd-home .pd-shared-header button:focus-visible,
+.pd-public-header a:focus-visible,
+.pd-public-header button:focus-visible,
+.careers-header a:focus-visible,
+.careers-header button:focus-visible {
+  outline: 3px solid #8bb2ff;
+  outline-offset: 3px;
+}
+
+
+/* ==========================================
+   PEOPLEDESK — CONSISTENT PUBLIC NAVBAR
+   Home | About | Careers | Contact
+   Add this at the VERY END of home.css
+========================================== */
+
+.pd-home .pd-header,
+.pd-home .pd-shared-header,
+.pd-public-header,
+.careers-header {
+  position: relative !important;
+  inset: auto !important;
+  z-index: 1000;
+
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
+  grid-template-rows: 64px;
+  align-items: center !important;
+
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0;
+  min-height: 88px !important;
+
+  margin: 0 !important;
+  padding: 12px clamp(24px, 5vw, 78px) !important;
+  gap: 0 !important;
+
+  color: #e9edf5 !important;
+  background: #17191a !important;
+  border: 0 !important;
+  border-bottom: 1px solid #30343a !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transform: none !important;
+  box-sizing: border-box;
+}
+
+/* LOGO — fixed left column */
+.pd-home .pd-header > .pd-brand,
+.pd-home .pd-shared-header > .pd-shared-brand,
+.pd-public-header > .pd-public-brand,
+.careers-header > .careers-brand {
+  grid-column: 1 !important;
+  grid-row: 1;
+
+  justify-self: start !important;
+  align-self: center !important;
+
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 11px !important;
+
+  min-width: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: #e9edf5 !important;
+  font-family: 'Manrope', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  white-space: nowrap;
+
+  position: static !important;
+  transform: none !important;
+}
+
+/* Logo icon */
+.pd-home .pd-brand-mark,
+.pd-home .pd-shared-brand-mark,
+.pd-public-brand-mark,
+.careers-brand-mark {
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+
+  display: grid;
+  place-items: center;
+
+  margin: 0;
+  border-radius: 15px;
+  color: #fff;
+  background: #155eef;
+}
+
+/* NAVIGATION — fixed middle column */
+.pd-home .pd-header > .pd-nav,
+.pd-home .pd-shared-header > .pd-shared-nav,
+.pd-public-header > .pd-public-nav,
+.careers-header > .careers-header-nav {
+  grid-column: 2 !important;
+  grid-row: 1;
+
+  justify-self: center !important;
+  align-self: center !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  width: max-content !important;
+  max-width: 100%;
+  min-width: 0;
+  height: 48px !important;
+  gap: clamp(24px, 2.8vw, 44px) !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  position: static !important;
+  transform: none !important;
+  overflow: visible;
+  white-space: nowrap;
+}
+
+/* Navigation links */
+.pd-home .pd-nav a,
+.pd-home .pd-shared-nav a,
+.pd-public-nav a,
+.careers-header-nav .careers-header-link {
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+
+  flex: 0 0 auto;
+  height: 48px;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: #d6dbe5 !important;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition: color 0.2s ease;
+}
+
+.pd-home .pd-nav a:hover,
+.pd-home .pd-shared-nav a:hover,
+.pd-public-nav a:hover,
+.careers-header-nav .careers-header-link:hover {
+  color: #60a5fa !important;
+}
+
+/* Active page — underline changes, position does not */
+.pd-home .pd-nav a.active,
+.pd-home .pd-shared-nav a.active,
+.pd-public-nav a.active,
+.careers-header-nav .careers-header-link.active {
+  color: #1683ff !important;
+}
+
+.pd-home .pd-nav a.active::after,
+.pd-home .pd-shared-nav a.active::after,
+.pd-public-nav a.active::after,
+.careers-header-nav .careers-header-link.active::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: #155eef;
+}
+
+/* LOGIN — fixed right column */
+.pd-home .pd-header > .pd-account,
+.pd-home .pd-shared-header > .pd-account-wrapper,
+.pd-home .pd-shared-header > a.pd-login,
+.pd-public-header > .pd-account-wrapper,
+.pd-public-header > a.pd-public-login,
+.careers-header > .pd-account-wrapper,
+.careers-header > .pd-public-login,
+.careers-header > .careers-header-account {
+  grid-column: 3 !important;
+  grid-row: 1;
+
+  justify-self: end !important;
+  align-self: center !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+
+  width: max-content;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  position: relative !important;
+  transform: none !important;
+}
+
+/* Login button appearance */
+.pd-home .pd-account .pd-login,
+.pd-home .pd-shared-header > a.pd-login,
+.pd-public-header .pd-public-login,
+.pd-public-header .pd-account-wrapper .pd-login,
+.careers-header .pd-public-login,
+.careers-header .pd-account-wrapper .pd-login {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 48px;
+  margin: 0 !important;
+  padding: 0 19px !important;
+
+  color: #1683ff !important;
+  background: transparent !important;
+  border: 1px solid #183b69 !important;
+  border-radius: 14px !important;
+  box-shadow: none !important;
+
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+}
+
+.pd-home .pd-account .pd-login:hover,
+.pd-public-header .pd-public-login:hover,
+.careers-header .pd-public-login:hover {
+  background: #20252c !important;
+}
+
+/* Dropdown remains attached to Login/account trigger */
+.pd-home .pd-account,
+.pd-home .pd-account-wrapper,
+.pd-public-header .pd-account-wrapper,
+.careers-header .pd-account-wrapper {
+  position: relative !important;
+}
+
+.pd-home .pd-account-menu,
+.pd-public-page .pd-account-menu,
+.careers-header .pd-account-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  left: auto;
+  z-index: 10001;
+}
+
+/* TABLET AND MOBILE */
+@media (max-width: 850px) {
+  .pd-home .pd-header,
+  .pd-home .pd-shared-header,
+  .pd-public-header,
+  .careers-header {
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    grid-template-rows: 48px 42px;
+    min-height: 112px !important;
+    padding: 12px 20px !important;
+    gap: 8px 12px !important;
+  }
+
+  .pd-home .pd-header > .pd-brand,
+  .pd-home .pd-shared-header > .pd-shared-brand,
+  .pd-public-header > .pd-public-brand,
+  .careers-header > .careers-brand {
+    grid-column: 1 !important;
+    grid-row: 1;
+    font-size: 20px;
+  }
+
+  .pd-home .pd-header > .pd-account,
+  .pd-home .pd-shared-header > .pd-account-wrapper,
+  .pd-home .pd-shared-header > a.pd-login,
+  .pd-public-header > .pd-account-wrapper,
+  .pd-public-header > a.pd-public-login,
+  .careers-header > .pd-account-wrapper,
+  .careers-header > .pd-public-login,
+  .careers-header > .careers-header-account {
+    grid-column: 2 !important;
+    grid-row: 1;
+  }
+
+  .pd-home .pd-header > .pd-nav,
+  .pd-home .pd-shared-header > .pd-shared-nav,
+  .pd-public-header > .pd-public-nav,
+  .careers-header > .careers-header-nav {
+    grid-column: 1 / -1 !important;
+    grid-row: 2;
+
+    justify-self: stretch !important;
+    justify-content: space-between !important;
+
+    width: 100% !important;
+    height: 42px !important;
+    gap: 16px !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+  }
+
+  .pd-home .pd-nav a,
+  .pd-home .pd-shared-nav a,
+  .pd-public-nav a,
+  .careers-header-nav .careers-header-link {
+    height: 42px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 420px) {
+  .pd-home .pd-header,
+  .pd-home .pd-shared-header,
+  .pd-public-header,
+  .careers-header {
+    padding-right: 14px !important;
+    padding-left: 14px !important;
+  }
+
+  .pd-home .pd-brand,
+  .pd-home .pd-shared-brand,
+  .pd-public-brand,
+  .careers-brand {
+    gap: 7px !important;
+    font-size: 18px !important;
+  }
+
+  .pd-home .pd-brand-mark,
+  .pd-home .pd-shared-brand-mark,
+  .pd-public-brand-mark,
+  .careers-brand-mark {
+    flex-basis: 36px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .pd-home .pd-nav,
+  .pd-home .pd-shared-nav,
+  .pd-public-nav,
+  .careers-header-nav {
+    gap: 13px !important;
+  }
+}
+
+
+/* =====================================================
+   PEOPLEDESK — ONE CONSISTENT NAVBAR
+   Home | About | Careers | Contact
+   Desktop: fixed 88px height
+   Mobile: fixed 112px height
+===================================================== */
+
+.pd-home .pd-header,
+.pd-home .pd-shared-header,
+.pd-public-header,
+.careers-header {
+  position: relative !important;
+  inset: auto !important;
+  z-index: 1000;
+
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
+  grid-template-rows: 64px !important;
+  align-items: center !important;
+
+  width: 100% !important;
+  height: 88px !important;
+  min-height: 88px !important;
+  max-height: 88px !important;
+  min-width: 0;
+
+  margin: 0 !important;
+  padding: 12px clamp(20px, 5vw, 78px) !important;
+  gap: 0 !important;
+
+  box-sizing: border-box !important;
+  background: #17191a !important;
+  color: #e9edf5 !important;
+  border: 0 !important;
+  border-bottom: 1px solid #30343a !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+/* Logo — left column */
+.pd-home .pd-header > .pd-brand,
+.pd-home .pd-shared-header > .pd-shared-brand,
+.pd-public-header > .pd-public-brand,
+.careers-header > .careers-brand {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  justify-self: start !important;
+  align-self: center !important;
+
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 11px !important;
+
+  min-width: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  position: static !important;
+  transform: none !important;
+  color: #e9edf5 !important;
+  white-space: nowrap;
+}
+
+/* Logo icon */
+.pd-home .pd-brand-mark,
+.pd-home .pd-shared-brand-mark,
+.pd-public-brand-mark,
+.careers-brand-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 46px;
+
+  width: 46px;
+  height: 46px;
+  margin: 0;
+  padding: 0;
+
+  color: #fff;
+  background: #155eef;
+  border-radius: 14px;
+}
+
+/* Navigation — always centered */
+.pd-home .pd-header > .pd-nav,
+.pd-home .pd-shared-header > .pd-shared-nav,
+.pd-public-header > .pd-public-nav,
+.careers-header > .careers-header-nav {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  justify-self: center !important;
+  align-self: center !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  width: max-content !important;
+  max-width: 100% !important;
+  min-width: 0;
+  height: 48px !important;
+  min-height: 48px !important;
+  max-height: 48px !important;
+
+  gap: clamp(20px, 2.8vw, 44px) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  position: static !important;
+  transform: none !important;
+  white-space: nowrap;
+  overflow: visible;
+}
+
+/* Navigation links */
+.pd-home .pd-nav a,
+.pd-home .pd-shared-nav a,
+.pd-public-nav a,
+.careers-header-nav .careers-header-link {
+  position: relative;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+
+  height: 48px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: #d6dbe5 !important;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.pd-home .pd-nav a:hover,
+.pd-home .pd-shared-nav a:hover,
+.pd-public-nav a:hover,
+.careers-header-nav .careers-header-link:hover {
+  color: #60a5fa !important;
+}
+
+/* Active link — underline does not change header height */
+.pd-home .pd-nav a.active,
+.pd-home .pd-shared-nav a.active,
+.pd-public-nav a.active,
+.careers-header-nav .careers-header-link.active {
+  color: #1683ff !important;
+}
+
+.pd-home .pd-nav a.active::after,
+.pd-home .pd-shared-nav a.active::after,
+.pd-public-nav a.active::after,
+.careers-header-nav .careers-header-link.active::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: #155eef;
+}
+
+/* Login/account — right column */
+.pd-home .pd-header > .pd-account,
+.pd-home .pd-shared-header > .pd-account-wrapper,
+.pd-home .pd-shared-header > a.pd-login,
+.pd-public-header > .pd-account-wrapper,
+.pd-public-header > a.pd-public-login,
+.careers-header > .pd-account-wrapper,
+.careers-header > .pd-public-login,
+.careers-header > .careers-header-account {
+  grid-column: 3 !important;
+  grid-row: 1 !important;
+  justify-self: end !important;
+  align-self: center !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+
+  width: max-content;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  position: relative !important;
+  transform: none !important;
+}
+
+/* Login button */
+.pd-home .pd-account .pd-login,
+.pd-home .pd-shared-header > a.pd-login,
+.pd-public-header .pd-public-login,
+.pd-public-header .pd-account-wrapper .pd-login,
+.careers-header .pd-public-login,
+.careers-header .pd-account-wrapper .pd-login {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 48px;
+  margin: 0 !important;
+  padding: 0 19px !important;
+
+  color: #1683ff !important;
+  background: transparent !important;
+  border: 1px solid #183b69 !important;
+  border-radius: 14px !important;
+  box-shadow: none !important;
+
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+}
+
+/* Keep account dropdown attached to its trigger */
+.pd-home .pd-account,
+.pd-home .pd-account-wrapper,
+.pd-public-header .pd-account-wrapper,
+.pd-public-page .pd-account-wrapper,
+.careers-header .pd-account-wrapper {
+  position: relative !important;
+}
+
+.pd-home .pd-account-menu,
+.pd-public-page .pd-account-menu,
+.careers-header .pd-account-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  left: auto;
+  z-index: 10001;
+}
+
+/* Tablet and mobile: consistent two-row header */
+@media (max-width: 850px) {
+  .pd-home .pd-header,
+  .pd-home .pd-shared-header,
+  .pd-public-header,
+  .careers-header {
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    grid-template-rows: 48px 42px !important;
+
+    height: 112px !important;
+    min-height: 112px !important;
+    max-height: 112px !important;
+
+    padding: 11px 20px !important;
+    gap: 8px 12px !important;
+  }
+
+  .pd-home .pd-header > .pd-brand,
+  .pd-home .pd-shared-header > .pd-shared-brand,
+  .pd-public-header > .pd-public-brand,
+  .careers-header > .careers-brand {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+  }
+
+  .pd-home .pd-header > .pd-account,
+  .pd-home .pd-shared-header > .pd-account-wrapper,
+  .pd-home .pd-shared-header > a.pd-login,
+  .pd-public-header > .pd-account-wrapper,
+  .pd-public-header > a.pd-public-login,
+  .careers-header > .pd-account-wrapper,
+  .careers-header > .pd-public-login,
+  .careers-header > .careers-header-account {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+  }
+
+  .pd-home .pd-header > .pd-nav,
+  .pd-home .pd-shared-header > .pd-shared-nav,
+  .pd-public-header > .pd-public-nav,
+  .careers-header > .careers-header-nav {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    justify-self: stretch !important;
+    justify-content: space-between !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 42px !important;
+    min-height: 42px !important;
+    max-height: 42px !important;
+
+    gap: 12px !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .pd-home .pd-nav a,
+  .pd-home .pd-shared-nav a,
+  .pd-public-nav a,
+  .careers-header-nav .careers-header-link {
+    height: 42px !important;
+    font-size: 13px;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 420px) {
+  .pd-home .pd-header,
+  .pd-home .pd-shared-header,
+  .pd-public-header,
+  .careers-header {
+    padding-right: 14px !important;
+    padding-left: 14px !important;
+  }
+
+  .pd-home .pd-brand,
+  .pd-home .pd-shared-brand,
+  .pd-public-brand,
+  .careers-brand {
+    gap: 7px !important;
+    font-size: 18px !important;
+  }
+
+  .pd-home .pd-brand-mark,
+  .pd-home .pd-shared-brand-mark,
+  .pd-public-brand-mark,
+  .careers-brand-mark {
+    flex-basis: 36px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .pd-home .pd-nav,
+  .pd-home .pd-shared-nav,
+  .pd-public-nav,
+  .careers-header-nav {
+    gap: 10px !important;
+  }
+}
