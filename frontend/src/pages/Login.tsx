@@ -1,4 +1,3 @@
-
 import { useState, type FormEvent } from 'react'
 import {
   Link,
@@ -88,18 +87,6 @@ function isEmployeeUser(user: unknown): boolean {
   )
 }
 
-function getDefaultDestination(user: unknown): string {
-  if (isAdminUser(user)) {
-    return '/dashboard'
-  }
-
-  if (isEmployeeUser(user)) {
-    return '/my-dashboard'
-  }
-
-  return '/careers'
-}
-
 function getSafeInternalPath(from: unknown): string | null {
   if (typeof from !== 'string') {
     return null
@@ -163,31 +150,30 @@ function resolveDestination(
   user: unknown,
 ): string {
   const savedPath = getSafeInternalPath(from)
+  const pathname = savedPath?.split(/[?#]/)[0] || ''
 
   if (isAdminUser(user)) {
-    return savedPath && isAdminWorkspace(savedPath.split(/[?#]/)[0])
+    return savedPath && isAdminWorkspace(pathname)
       ? savedPath
       : '/dashboard'
   }
 
   if (isEmployeeUser(user)) {
-    return savedPath && isEmployeeWorkspace(savedPath.split(/[?#]/)[0])
+    return savedPath && isEmployeeWorkspace(pathname)
       ? savedPath
       : '/my-dashboard'
   }
 
-  // Ordinary users can return to public pages, but never
-  // to protected employee or HR pages.
+  // Ordinary users may return to public pages,
+  // but must not enter employee or HR workspaces.
   if (savedPath) {
-    const pathname = savedPath.split(/[?#]/)[0]
-
-    const protectedPath = PROTECTED_PATHS.some(
+    const isProtected = PROTECTED_PATHS.some(
       path =>
         pathname === path ||
         pathname.startsWith(`${path}/`),
     )
 
-    if (!protectedPath) {
+    if (!isProtected) {
       return savedPath
     }
   }
@@ -208,7 +194,7 @@ export default function Login() {
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
 
-  // Restore the previous page after login, if one was saved.
+  // Restore the previous page after login.
   const savedPath =
     typeof window !== 'undefined'
       ? sessionStorage.getItem('pd_return_path')
@@ -228,7 +214,7 @@ export default function Login() {
     )
   }
 
-  // Already authenticated: redirect to the correct destination.
+  // Send already-authenticated users to the correct workspace.
   if (user) {
     return (
       <Navigate
