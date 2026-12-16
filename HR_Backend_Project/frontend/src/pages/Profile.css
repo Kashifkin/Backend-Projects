@@ -1,0 +1,104 @@
+
+/* ==========================================
+   PROFILE PAGE — DARK THEME FIX
+   ========================================== */
+
+.profile-page {
+  background: transparent !important;
+  color: var(--text);
+}
+
+/* Main profile banner */
+.profile-page .profile-hero {
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text);
+}
+
+/* Profile name and headings */
+.profile-page-heading h2,
+.profile-page-heading p,
+.profile-hero-copy h3,
+.profile-overline,
+.profile-username,
+.profile-section-heading h3,
+.profile-section-heading p {
+  color: var(--text) !important;
+}
+
+/* Personal information and account overview cards */
+.profile-page .profile-details-card {
+  background: var(--surface) !important;
+  border-color: var(--border) !important;
+}
+
+/* First name, last name, username, email and account boxes */
+.profile-page .profile-info-item {
+  background: var(--surface-secondary) !important;
+  border-color: var(--border) !important;
+}
+
+/* Information labels and values */
+.profile-page .profile-info-label {
+  color: var(--text-secondary) !important;
+}
+
+.profile-page .profile-info-item strong {
+  color: var(--text) !important;
+}
+
+/* Icon backgrounds */
+.profile-page .profile-section-icon,
+.profile-page .profile-info-icon {
+  background: rgba(99, 102, 241, 0.16) !important;
+  color: #a5b4fc !important;
+}
+
+/* Edit form fields */
+.profile-page .profile-field {
+  color: var(--text) !important;
+}
+
+.profile-page .profile-field input {
+  background: var(--surface-secondary) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+
+.profile-page .profile-field input::placeholder {
+  color: var(--text-light);
+}
+
+/* Choose picture button */
+.profile-page .profile-btn-secondary {
+  background: var(--surface-secondary) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+
+.profile-page .profile-btn-secondary:hover:not(:disabled) {
+  background: #293548 !important;
+}
+
+/* Keep the existing blue Save picture button */
+
+/* Profile picture guidance */
+.profile-page .profile-picture-hint {
+  color: var(--text-secondary) !important;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Selected picture notice */
+.profile-page .profile-file-notice {
+  background: var(--surface-secondary);
+  color: #a5b4fc;
+  border-color: var(--border);
+}
+
+/* Loading text */
+.profile-page .profile-loading {
+  color: var(--text-secondary);
+}
+
+/* Keep the existing Admin/Employee and account-status badges unchanged */
