@@ -3,7 +3,7 @@ import { useState, type FormEvent } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { ArrowLeft, CheckCircle, Eye, EyeOff } from 'lucide-react'
 import { api, errorMessage } from '../api'
-
+import './ResetPassword.css'
 export default function ResetPassword() {
   const [searchParams] = useSearchParams()
   const navigate = useNavigate()
@@ -54,7 +54,7 @@ export default function ResetPassword() {
   }
 
   return (
-    <div className="auth-page">
+    <div className="auth-page reset-page">
       <section className="auth-form-side">
         <form className="auth-card" onSubmit={submit}>
           <div className="brand">
