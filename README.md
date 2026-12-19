@@ -24,7 +24,7 @@
 
 </div>
 
-## 👨‍💻 About Me
+##  About Me
 
 I'm Kashif Mairaj, an aspiring Python backend developer interested in building the systems that power modern web applications.
 
@@ -32,13 +32,13 @@ I'm focused on Python, backend architecture, RESTful APIs, database management, 
 
 My goal is to develop strong backend engineering skills and build practical projects that solve real-world problems.
 
-- 🐍 **Primary language:** Python
-- ⚙️ **Focus:** Backend development and API engineering
-- 🗄️ **Interests:** Databases, authentication, and system design
-- 🚀 **Goal:** Build reliable, scalable, and maintainable applications
-- 🤝 **Open to:** Learning opportunities and meaningful collaboration
+-  **Primary language:** Python
+-  **Focus:** Backend development and API engineering
+-  **Interests:** Databases, authentication, and system design
+-  **Goal:** Build reliable, scalable, and maintainable applications
+-  **Open to:** Learning opportunities and meaningful collaboration
 
-## 🛠️ Backend Technology Stack
+##  Backend Technology Stack
 
 <div align="center">
 
@@ -82,7 +82,7 @@ My goal is to develop strong backend engineering skills and build practical proj
 
 </details>
 
-## 🧠 What I'm Interested In
+##  What I'm Interested In
 
 - **Backend Engineering** — designing maintainable application logic and service layers.
 - **API Development** — building clear, consistent, and well-documented APIs.
@@ -91,7 +91,7 @@ My goal is to develop strong backend engineering skills and build practical proj
 - **Performance & Scalability** — caching, asynchronous tasks, and efficient request handling.
 - **Software Quality** — automated testing, debugging, and clean architecture.
 
-## 🚀 Projects
+##  Projects
 
 I aim to build practical projects that demonstrate backend engineering fundamentals, API design, database integration, authentication, testing, and deployment.
 
@@ -105,7 +105,7 @@ I aim to build practical projects that demonstrate backend engineering fundament
 
 </div>
 
-## ⚡ Backend Developer Skill Map
+##  Backend Developer Skill Map
 
 <div align="center">
 
@@ -123,7 +123,7 @@ I aim to build practical projects that demonstrate backend engineering fundament
 <tr>
 <td align="center" width="50%">
 
-### 🐍 Backend
+###  Backend
 
 Python · FastAPI · Django
 
@@ -132,7 +132,7 @@ REST APIs · Authentication
 </td>
 <td align="center" width="50%">
 
-### 🗄️ Databases
+###  Databases
 
 PostgreSQL · SQL
 
@@ -143,7 +143,7 @@ SQLAlchemy · Redis
 <tr>
 <td align="center" width="50%">
 
-### 🧪 Code Quality
+###  Code Quality
 
 pytest · Type Hints
 
@@ -152,7 +152,7 @@ Debugging · Clean Code
 </td>
 <td align="center" width="50%">
 
-### ⚙️ Tools & Deployment
+###  Tools & Deployment
 
 Git · GitHub · Docker
 
@@ -167,7 +167,7 @@ Linux · CI/CD
 **My approach:** Learn the fundamentals. Build practical projects. Write reliable code.
 
 </div>
-## 🌱 My Development Philosophy
+##  My Development Philosophy
 
 ```python
 class Developer:
