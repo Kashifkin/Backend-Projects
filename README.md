@@ -1,95 +1,171 @@
-<div align="center">
+ <div align="center">
 
 # Kashif Mairaj
 
-**[YOUR TAGLINE, e.g. "Role · focus area · what you build"]**
+###  Backend Developer | Building the Logic Behind the Web
 
-<sub>[CITY / COUNTRY, optional] · [OPEN TO: roles / freelance / collaboration, optional]</sub>
+*Passionate about backend engineering, APIs, databases, and building reliable applications.*
 
 <br/>
 
-<a href="https://github.com/Kashif22king"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Kashif22king-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/kashif-mairaj-6bb872433/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Kashif%20Mairaj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:Kashif22king@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Kashif22king%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://github.com/Kashif22king">
+  <img src="https://img.shields.io/badge/GitHub-Kashif22king-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/kashif-mairaj-6bb872433/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:Kashif22king@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:123047,100:0f766e&height=3&section=header" width="100%" alt=""/>
 
 </div>
 
----
+## 👨‍💻 About Me
 
-## About
+I'm Kashif Mairaj, an aspiring Python backend developer interested in building the systems that power modern web applications.
 
-<!-- REPLACE: 2-4 sentences, first person. Cover who you are, what you work on, what you care about. -->
-[ABOUT ME: Write a short, honest introduction here. Mention your actual background, the kind of problems you enjoy, and what you are working toward.]
+I'm focused on Python, backend architecture, RESTful APIs, database management, and writing clean, maintainable code. I enjoy exploring how applications work behind the scenes, from handling requests and managing data to designing reliable services.
 
-## Technologies
+My goal is to develop strong backend engineering skills and build practical projects that solve real-world problems.
 
-<!-- REPLACE: Add ONLY technologies you genuinely use.
-     Build the icon row at https://skillicons.dev (e.g. https://skillicons.dev/icons?i=ID1,ID2&theme=dark).
-     Then replace the placeholder line below with:
+- 🐍 **Primary language:** Python
+- ⚙️ **Focus:** Backend development and API engineering
+- 🗄️ **Interests:** Databases, authentication, and system design
+- 🚀 **Goal:** Build reliable, scalable, and maintainable applications
+- 🤝 **Open to:** Learning opportunities and meaningful collaboration
 
-<p>
-  <a href="https://skillicons.dev">
-    <img alt="Technologies I use" src="https://skillicons.dev/icons?i=ID1,ID2,ID3&theme=dark">
-  </a>
-</p>
--->
+## 🛠️ Backend Technology Stack
 
-| | |
+<div align="center">
+
+### Core Language & Frameworks
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask&theme=dark" alt="Python backend technologies"/>
+</a>
+
+### Databases & Caching
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,sqlite&theme=dark" alt="Database technologies"/>
+</a>
+
+### Development Tools & Infrastructure
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,postman,vscode&theme=dark" alt="Development tools"/>
+</a>
+
+</div>
+
+<details>
+<summary><strong>📚 Technologies to explore across the Python backend ecosystem</strong></summary>
+
+| Area | Technologies |
 |---|---|
-| **Languages** | [e.g. your languages] |
-| **Frameworks & Libraries** | [your frameworks] |
-| **Databases** | [your databases] |
-| **Tools & Platforms** | [your tools] |
+| Language | Python, type hints, asynchronous programming |
+| Backend frameworks | FastAPI, Django, Flask |
+| API development | REST, OpenAPI, Pydantic |
+| Databases | PostgreSQL, MySQL, SQLite, MongoDB |
+| Data access | SQLAlchemy, Django ORM |
+| Caching & background jobs | Redis, Celery |
+| Testing | pytest, unittest |
+| Authentication | OAuth 2.0, JWT, session-based authentication |
+| DevOps | Git, Docker, Linux, CI/CD |
+| Deployment | Cloud platforms, application servers, reverse proxies |
 
-## Featured Projects
+*This is a roadmap of relevant technologies, not a claim that I have mastered each one.*
 
-<!-- REPLACE: Pin your best 2-4 repos. Delete any row you do not need. Add a demo link only if it exists. -->
+</details>
 
-| Project | Description | Stack | Links |
-|---|---|---|---|
-| **[PROJECT NAME]** | [One-sentence description of what it does] | [Actual stack] | [Repo](https://github.com/Kashif22king/REPO-NAME) |
-| **[PROJECT NAME]** | [One-sentence description of what it does] | [Actual stack] | [Repo](https://github.com/Kashif22king/REPO-NAME) |
+## 🧠 What I'm Interested In
 
-## GitHub Activity
+- **Backend Engineering** — designing maintainable application logic and service layers.
+- **API Development** — building clear, consistent, and well-documented APIs.
+- **Database Engineering** — data modeling, SQL queries, relationships, and optimization.
+- **Application Security** — authentication, authorization, input validation, and secure coding.
+- **Performance & Scalability** — caching, asynchronous tasks, and efficient request handling.
+- **Software Quality** — automated testing, debugging, and clean architecture.
+
+## 🚀 Projects
+
+I aim to build practical projects that demonstrate backend engineering fundamentals, API design, database integration, authentication, testing, and deployment.
+
+*Explore my GitHub repositories for my latest work.*
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Kashif22king&show_icons=true&hide_border=true&theme=tokyonight&bg_color=00000000">
-  <img alt="Kashif22king GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Kashif22king&show_icons=true&hide_border=true&bg_color=00000000" height="165">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Kashif22king&layout=compact&hide_border=true&theme=tokyonight&bg_color=00000000">
-  <img alt="Kashif22king top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kashif22king&layout=compact&hide_border=true&bg_color=00000000" height="165">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Kashif22king&hide_border=true&theme=tokyonight&background=00000000">
-  <img alt="Kashif22king contribution streak" src="https://streak-stats.demolab.com?user=Kashif22king&hide_border=true&background=00000000">
-</picture>
+<a href="https://github.com/Kashif22king?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My%20Repositories-0f766e?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub repositories"/>
+</a>
 
 </div>
 
-## Current Focus
-
-<!-- REPLACE with real items, or delete the section. -->
-- **Building:** [what you are working on]
-- **Learning:** [what you are studying or exploring]
-
-## Collaboration
-
-I am open to [open-source contributions / interesting projects / collaboration, edit to fit]. If something here matches what you are working on, feel free to reach out.
-
-## Connect
+## 📊 GitHub Overview
 
 <div align="center">
 
-<a href="mailto:Kashif22king@gmail.com">Email</a> ·
-<a href="https://www.linkedin.com/in/kashif-mairaj-6bb872433/">LinkedIn</a> ·
-<a href="https://github.com/Kashif22king">GitHub</a>
+<a href="https://github.com/Kashif22king">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Kashif22king&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117&rank_icon=github" alt="GitHub statistics for Kashif Mairaj"/>
+</a>
+
+<a href="https://github.com/Kashif22king">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kashif22king&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117" alt="Most-used programming languages"/>
+</a>
 
 <br/>
 
-<sub>Thanks for stopping by.</sub>
+<img src="https://streak-stats.demolab.com?user=Kashif22king&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub contribution streak"/>
+
+</div>
+
+## 🌱 My Development Philosophy
+
+```python
+class Developer:
+    def __init__(self, name: str):
+        self.name = name
+        self.focus = "Python Backend Development"
+
+    def principles(self) -> list[str]:
+        return [
+            "Write clean, readable code",
+            "Build before you overcomplicate",
+            "Test assumptions, not just features",
+            "Learn continuously",
+            "Prioritize security and reliability",
+        ]
+
+
+kashif = Developer("Kashif Mairaj")
+```
+
+##  Let's Connect
+
+I'm interested in connecting with developers, learning from the community, and exploring opportunities to grow through real-world software development.
+
+<div align="center">
+
+<a href="mailto:Kashif22king@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Kashif22king%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Kashif"/>
+</a>
+
+<a href="https://www.linkedin.com/in/kashif-mairaj-6bb872433/">
+  <img src="https://img.shields.io/badge/LinkedIn-Kashif%20Mairaj-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile"/>
+</a>
+
+<a href="https://github.com/Kashif22king">
+  <img src="https://img.shields.io/badge/GitHub-Kashif22king-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub profile"/>
+</a>
+
+<br/><br/>
+
+*Building one project, solving one problem, and learning one concept at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f766e,50:123047,100:0f172a&height=3&section=footer" width="100%" alt=""/>
 
 </div>
