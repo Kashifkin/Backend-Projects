@@ -194,17 +194,14 @@ I'm interested in connecting with developers, learning from the community, and e
 
 <div align="center">
 
-<a href="mailto:Kashif22king@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Kashif22king%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email Kashif"/>
-</a>
+Gmail : Kashif22king@gmail.com
+ 
 
 <a href="https://www.linkedin.com/in/kashif-mairaj-6bb872433/">
   <img src="https://img.shields.io/badge/LinkedIn-Kashif%20Mairaj-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile"/>
 </a>
 
-<a href="https://github.com/Kashif22king">
-  <img src="https://img.shields.io/badge/GitHub-Kashif22king-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub profile"/>
-</a>
+
 
 <br/><br/>
 
