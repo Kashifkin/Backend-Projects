@@ -166,10 +166,6 @@ Linux · CI/CD
 
 **My approach:** Learn the fundamentals. Build practical projects. Write reliable code.
 
-<a href="https://github.com/Kashif22king?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore%20My%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories"/>
-</a>
-
 </div>
 ## 🌱 My Development Philosophy
 
