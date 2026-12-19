@@ -105,24 +105,72 @@ I aim to build practical projects that demonstrate backend engineering fundament
 
 </div>
 
-## 📊 GitHub Overview
+## ⚡ Backend Developer Skill Map
 
 <div align="center">
 
-<a href="https://github.com/Kashif22king">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Kashif22king&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117&rank_icon=github" alt="GitHub statistics for Kashif Mairaj"/>
-</a>
-
-<a href="https://github.com/Kashif22king">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kashif22king&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117" alt="Most-used programming languages"/>
-</a>
+*Exploring the technologies that power modern backend applications.*
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Kashif22king&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub contribution streak"/>
+<img src="https://img.shields.io/badge/Python-Backend%20Development-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Backend Development"/>
+<img src="https://img.shields.io/badge/API-Development-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="API Development"/>
+<img src="https://img.shields.io/badge/SQL-Database%20Engineering-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="Database Engineering"/>
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### 🐍 Backend
+
+Python · FastAPI · Django
+
+REST APIs · Authentication
+
+</td>
+<td align="center" width="50%">
+
+### 🗄️ Databases
+
+PostgreSQL · SQL
+
+SQLAlchemy · Redis
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### 🧪 Code Quality
+
+pytest · Type Hints
+
+Debugging · Clean Code
+
+</td>
+<td align="center" width="50%">
+
+### ⚙️ Tools & Deployment
+
+Git · GitHub · Docker
+
+Linux · CI/CD
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+**My approach:** Learn the fundamentals. Build practical projects. Write reliable code.
+
+<a href="https://github.com/Kashif22king?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore%20My%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories"/>
+</a>
 
 </div>
-
 ## 🌱 My Development Philosophy
 
 ```python
