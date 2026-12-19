@@ -192,7 +192,7 @@ kashif = Developer("Kashif Mairaj")
 
 I'm interested in connecting with developers, learning from the community, and exploring opportunities to grow through real-world software development.
 
-<div align="center">
+
 
 Gmail : Kashif22king@gmail.com
  
